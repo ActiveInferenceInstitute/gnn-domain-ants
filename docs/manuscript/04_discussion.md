@@ -135,3 +135,53 @@ For a field test, estimate decay from time series following a pause in depositio
 Stress changed the mean gain by 0.3904 (paired SE 0.001159). The complete policy outputs differed in 512 mechanism worlds and 512 stress worlds. The recovery endpoint was mean opportunity loss in the first six ticks following the obstruction. Its proposed-minus-comparator contrast was -0.6622 under the mechanism and -1.189 under stress.
 
 Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.9981 to 0.9961.
+
+# Prospective replication and sensitivity
+
+We committed each protocol and the executable scoring rules to the public repository before drawing any labels for this replication. We used 512 fresh labels per study. Each label defines a matched comparison under the mechanism and stress settings. A diagnostic run restores one factor in the stress setting to its mechanism value. It shares that label and contributes no extra independent observation.
+
+The primary estimate is the mean gain under stress. A positive gain favors the proposed policy in the study’s own units. Write $g_i(s)$ for the signed gain on label $i$ in setting $s$. If $r$ restores a single factor of the stress setting $s$, the paired sensitivity estimate and its Monte Carlo standard error are
+
+$$
+d_i = g_i(r)-g_i(s), \qquad
+\bar d=\frac{1}{n}\sum_i d_i, \qquad
+\mathrm{SE}(\bar d)=\sqrt{\frac{\sum_i(d_i-\bar d)^2}{n(n-1)}}.
+$$ {#eq:pairedrestore}
+
+The effect in [@eq:pairedrestore] measures how the policy comparison changes. A positive value can arise even when both policies deteriorate. Parentheses below give paired standard errors. A tie means equal utility on one label. The last column counts ties on which the full reference outputs differ, including differences in reported probabilities.
+
+## Encounter quality and reserve activation
+
+Does restoring the sparse encounter rate improve reserve allocation under worker loss? The diagnostic changes `sparse` from 0.15 to 0.28. We measure gain in task ticks plus deployment cost per tick.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0.2302 (0.01144) | 418 | 4 | 90 | 3 |
+| Stress | 0.06072 (0.00752) | 381 | 5 | 126 | 5 |
+| Restored | 0.07028 (0.006174) | 403 | 17 | 92 | 17 |
+
+Stress minus mechanism was −0.1695 (0.01133). Restoration minus stress was 0.009565 (0.00625). The recovery endpoint was mean backlog over the first four ticks from the removal or sham checkpoint. Its stress difference, proposed minus baseline, was −0.052 (0.00718).
+
+Restoring the sparse encounter rate changed the stress advantage only modestly. Event frequency and the fidelity of each mark remain separate explanations. A contact count alone cannot identify how much reserve allocation should change.
+
+**Decision boundary.** At a single queue update, assigning reserve capacity to a queue removes the smaller of its positive unmet load and the reserve. A switch pays at that tick only if this relief exceeds the relief forgone at the other queue plus the switching charge.
+
+## Trail allocation after route disruption
+
+Does faster decay of obsolete evidence reduce the value of paid inspection? The diagnostic changes `retention` from 0.93 to 0.83. We measure gain in resource units foregone per tick.
+
+| Setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
+|:---|---:|---:|---:|---:|---:|
+| Mechanism | 0.1922 (0.001229) | 512 | 0 | 0 | 0 |
+| Stress | 0.5837 (0.00095) | 512 | 0 | 0 | 0 |
+| Restored | 0.3722 (0.0007154) | 512 | 0 | 0 | 0 |
+
+Stress minus mechanism was 0.3916 (0.001254). Restoration minus stress was −0.2116 (0.0006262). The recovery endpoint was mean opportunity loss in the first six ticks following the obstruction. Its stress difference, proposed minus baseline, was −1.2 (0.004414).
+
+Shortening trail persistence reduced the gain from fresh inspection. A faster loss of obsolete trail information gives the uninformed policy a way to recover even without paying for a new signal.
+
+**Decision boundary.** Moving foragers from the poorer route to the richer one reduces one-interval regret by the number moved times the yield gap. Equal yields make different allocations score identically.
+
+## Limits of the comparison
+
+The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.

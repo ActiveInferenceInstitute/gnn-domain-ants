@@ -1,0 +1,20 @@
+{
+  "ablation": 512,
+  "backend": "jax",
+  "kernel": "3f85c19f5e1f384f6a4e0585ec51a6525aebf296360a7197d9b417bb81122d33",
+  "labels": "d2e637b2676661615a86dab2ac6971d4af1a475bd1a64942f87d50f7d21eee50",
+  "ledger": "6ce79046157b88ba9c603494fb46c526dbb5dc38164d802d809ff9c4f3d06c2d",
+  "pairs": 1024,
+  "platform": "cpu",
+  "precision": "float64",
+  "restoration": [
+    0.009565429687499984,
+    0.006250216827231322
+  ],
+  "shift": [
+    -0.16951171874999998,
+    0.011334997371059643
+  ],
+  "study": "07.primary",
+  "version": "0.12.1"
+}

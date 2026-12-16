@@ -1,0 +1,141 @@
+{
+  "backend": "rxinfer",
+  "input_sha256": "609ad95a4db3da246533c2b262e76d70d7853342cafae72c1dec383bc260c4b4",
+  "ledger": "6ce79046157b88ba9c603494fb46c526dbb5dc38164d802d809ff9c4f3d06c2d",
+  "prior": 1.0,
+  "project": "89e5eee20824ea346a798c375b3d54b9e1b5b2d37303c3a828a37a51dbca449a",
+  "result": {
+    "filters": [
+      {
+        "generated_model": "07.primary/mechanism/detected-weak-contact",
+        "smoothed_posteriors": [
+          [
+            0.49619905736622677,
+            0.5038009426337732
+          ],
+          [
+            0.5038009426337732,
+            0.49619905736622677
+          ]
+        ],
+        "worker_posteriors": [
+          [
+            0.49000000000000005,
+            0.51
+          ],
+          [
+            0.5038009426337732,
+            0.49619905736622677
+          ]
+        ]
+      },
+      {
+        "generated_model": "07.primary/restored/detected-weak-contact",
+        "smoothed_posteriors": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "worker_posteriors": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ]
+      },
+      {
+        "generated_model": "07.primary/stress/detected-weak-contact",
+        "smoothed_posteriors": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ],
+        "worker_posteriors": [
+          [
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.5
+          ]
+        ]
+      }
+    ],
+    "results": [
+      {
+        "conditional": [
+          419.0,
+          91.0
+        ],
+        "decisive": [
+          509.0,
+          5.0
+        ],
+        "phase": "mechanism",
+        "predictive": [
+          0.8135767147325856,
+          0.009727626459143934,
+          0.17669565880827043
+        ],
+        "study": "07.primary"
+      },
+      {
+        "conditional": [
+          404.0,
+          93.0
+        ],
+        "decisive": [
+          496.0,
+          18.0
+        ],
+        "phase": "restored",
+        "predictive": [
+          0.7844107446233823,
+          0.035019455252918275,
+          0.18056980012369941
+        ],
+        "study": "07.primary"
+      },
+      {
+        "conditional": [
+          382.0,
+          127.0
+        ],
+        "decisive": [
+          508.0,
+          6.0
+        ],
+        "phase": "stress",
+        "predictive": [
+          0.7417305619472072,
+          0.011673151750972721,
+          0.24659628630182012
+        ],
+        "study": "07.primary"
+      }
+    ],
+    "runtime": {
+      "JSON": "1.13.4",
+      "RxInfer": "6.2.0",
+      "julia": "1.13.4"
+    }
+  },
+  "sample": "registered",
+  "study": "07.primary",
+  "worker": "3ed9b44d7d41f488ea6dfc5ababdac5010cc95e0596448146a01894e7c414bf1"
+}
