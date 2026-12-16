@@ -2,7 +2,7 @@ paper:
   title: Contact reliability and adaptive allocation in simulated ant colonies
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Twenty-four workers across three task zones
+    alt: Paired mean gains with standard errors for Task cost saved and Resource loss avoided under two alternative settings.
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md
@@ -14,8 +14,8 @@ authors:
   email: daniel@activeinference.institute
   orcid: 0000-0001-6232-9096
 publication:
-  release_status: unreleased
-  doi_status: 10.5281/zenodo.25247915 (reserved)
+  release_status: published
+  doi: 10.5281/zenodo.25247915
 metadata:
   language: en
 manuscript_dir: docs/manuscript

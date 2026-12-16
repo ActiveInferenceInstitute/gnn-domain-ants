@@ -185,3 +185,99 @@ Shortening trail persistence reduced the gain from fresh inspection. A faster lo
 ## Limits of the comparison
 
 The two studies use different labels. The three settings within a study reuse labels, and the paired errors preserve this dependence. The restoration changes one parameter at the stressed values of all others. Its effect can differ at another point in the model. The Lean results establish conditional statements. The matching executable checks test their boundaries on constructed examples. Neither step establishes that the assumed data-generating process holds in the field.
+
+
+# Exploratory sensitivity of the comparisons
+
+We chose the following diagnostics after examining the registered outcomes. All calculations reuse the public labels. The comparisons describe what happens inside the simulators and supply no independent replication.
+
+## Changing two assumptions together
+
+Write $g_i(a,b)$ for the oriented gain on label $i$. The registered parameter moves from the stressed value $a_0$ to the restored value $a_1$. We repeat that comparison after changing a second parameter from $b_0$ to $b_1$. For each label we calculate
+
+$$
+I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
+$$ {#eq:twofactors}
+
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid. In a sequential simulation the same random stream can yield a different event sequence after the first parameter change.
+
+## Task cost saved
+
+Does contact density matter as much after losing fewer active workers?
+
+The proposal `calibrated_marks` competes with `equal_marks`. Gain is measured in task ticks plus deployment cost per tick. The two gain columns vary `removal`.
+
+| Sparse | Original 3, gain (SE) | Alternate 2, gain (SE) |
+| --- | --- | --- |
+| 0.15 | 0.060719 (0.0075203) | 0.31273 (0.018044) |
+| 0.1825 | 0.062637 (0.0072095) | 0.32081 (0.017099) |
+| 0.215 | 0.067322 (0.0064177) | 0.33151 (0.016198) |
+| 0.2475 | 0.07151 (0.006263) | 0.35431 (0.016075) |
+| 0.28 | 0.070284 (0.0061737) | 0.36098 (0.016758) |
+
+The original endpoint change was 0.0095654 (0.0062502). The alternative change was 0.048252 (0.013702). Their paired interaction was **0.038686 (0.010148)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 512 and the pair of scores for 505. The gain changed for 492 labels. The winning policy switched strictly for 103. A policy output can include a probability even when the terminal action stays the same.
+
+Restoring encounters helps more after two active workers are removed. With three removals the gain peaks at the penultimate rate, and 103 labels reverse the preferred policy between endpoints. The aggregate slope hides heterogeneity in task queues and available labor.
+
+## Resource loss avoided
+
+Does faster trail decay matter when private inspections are less reliable?
+
+The proposal `inspection_blend` competes with `trail_following`. Gain is measured in resource units foregone per tick. The two gain columns vary `probe_noise`.
+
+| Retention | Original 0.12, gain (SE) | Alternate 0.25, gain (SE) |
+| --- | --- | --- |
+| 0.93 | 0.58374 (0.00095002) | 0.46346 (0.0031093) |
+| 0.905 | 0.50334 (0.00086166) | 0.38605 (0.0030962) |
+| 0.88 | 0.4601 (0.00080717) | 0.34772 (0.0031101) |
+| 0.855 | 0.37167 (0.00074625) | 0.2634 (0.0030937) |
+| 0.83 | 0.37218 (0.00071542) | 0.26986 (0.0030264) |
+
+The original endpoint change was -0.21157 (0.00062619). The alternative change was -0.19359 (0.0017538). Their paired interaction was **0.017972 (0.0018912)** in the same units.
+
+At the original setting of the second parameter, moving between endpoints changed the released observations for 512 labels, the pair of policy outputs for 512 and the pair of scores for 512. The gain changed for 512 labels. The winning policy switched strictly for 0. A policy output can include a probability even when the terminal action stays the same.
+
+Faster decay reduces the value of blending inspections into trail following under both noise levels. The largest step toward faster decay produces a small rebound at the end of both profiles. The interaction concerns the benefit of inspecting, without identifying the physical decay rate of any real trail.
+
+The two cover panels show these gains in their respective units. Bars represent one paired standard error within a cell. A line joins evaluated settings to guide the eye. It does not specify an interpolation law.
+
+## What is recovery worth?
+
+Let $g$ denote mean gain and $r$ the proposed policy’s mean recovery loss minus the baseline’s. A nonnegative weight $t$ converts recovery units into score units. For this hypothetical tradeoff,
+
+$$
+U(t)=g-tr,\qquad
+(\forall t\geq 0,\ U(t)>0)\ \Longleftrightarrow\ (g>0\ \land\ r\leq 0).
+$$ {#eq:recoverysign}
+
+The equivalence in [@eq:recoverysign] follows by testing zero and allowing arbitrarily large weights. Recovery may already contribute to the primary score. The weight measures an additional preference and needs a separate justification before practical use.
+
+## How concentrated is a strict lead?
+
+Orient individual contributions $x_i$ toward the leading arm. For any threshold $z\geq 0$, removing a set $D$ of at most $k$ labels discards a total bounded by
+
+$$
+\sum_{i\in D} x_i\ \leq\ kz+\sum_i\max(0,x_i-z).
+$$ {#eq:omitpairs}
+
+Each term is at most its capped part plus the positive excess. Sorting contributions from largest to smallest attains the worst removal. We report the smallest prefix that can erase the lead while retaining at least one label. A zero denotes an initial tie. If every pair favors one policy, no such prefix exists. The bound in [@eq:omitpairs] holds regardless of the probability that a particular pair goes missing.
+
+| Setting | Study I omissions | Study II omissions |
+|:---|---:|---:|
+| Mechanism | 299 | None possible |
+| Stress | 103 | None possible |
+| Restored | 159 | None possible |
+
+The deployment score advantage can disappear after 103 selected omissions under stress, compared with 299 in the mechanism setting. By contrast, each of the 512 paired resource trajectories favors the proposal in every setting of the second study. Even a single retained pair preserves the direction of that score comparison.
+
+The accompanying Lean development proves the conditional inequalities and checks recorded comparisons. The proofs do not establish field validity or the appropriateness of any recovery weight.
+
+## Distinguishing available workers from informative encounters
+
+Colony activity can recover after active workers are removed as previously inactive workers begin working [@charbonneau2017reserve]. That aggregate recovery leaves open how the next task was chosen. A worker near a vacant task may encounter more relevant marks and take up the task sooner even if it gives every mark equal weight. Spatial opportunity can then mimic sensitivity to reliability.
+
+Use independently annotated trajectories to compare two predictions on colonies withheld from model fitting. A proximity model predicts activation from location and time spent near vacant tasks. A second model also uses the history of contacts available before activation. Match workers on baseline activity and opportunity to encounter marks. Score the time to the first sustained task change as well as the colony backlog. If mark history adds no predictive value within matched opportunities, the reliability interpretation loses support.
+
+Trail following poses a related ambiguity. Ants can adjust pheromone deposition when conditions change [@czaczkes2015deposition]. A trail that disappears quickly may reflect reduced replenishment as well as chemical decay. Compare route choices after naturally recorded obstructions with predictions based on separately estimated deposition and persistence. Hold out entire obstruction events. Measure early losses and later route occupancy independently. A model with adaptive deposition and no paid inspection that predicts both trajectories as well as the inspection model would weaken the case for attributing the simulated gain to private information.

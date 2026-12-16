@@ -1,0 +1,180 @@
+{
+  "primary": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": 299,
+          "excess": "2494588869596792157/36028797018963968",
+          "removed": "4249626632384315813/36028797018963968",
+          "status": "erasable",
+          "survives": 298,
+          "threshold": "733711439292443/4503599627370496",
+          "total": "2123499766300841545/18014398509481984",
+          "witness_sha256": "6b9c992347ffaf5618acdf4f2ea40fe8b3f22962a8d8a1e2e5d500ff88ea1b55"
+        },
+        "gain": "2123499766300841545/9223372036854775808",
+        "recovery": "-969/8192",
+        "recovery_deletion": {
+          "count": 163,
+          "excess": "30",
+          "removed": "969/16",
+          "status": "erasable",
+          "survives": 162,
+          "threshold": "3/16",
+          "total": "969/16",
+          "witness_sha256": "3982f5ffa8a91c16b80a9610243b425d99e6f62f8c1a49df318c434bb20c97ea"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.ants_primary_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": 159,
+          "excess": "22087810547446201/1125899906842624",
+          "removed": "20311820725642415/562949953421312",
+          "status": "erasable",
+          "survives": 158,
+          "threshold": "116577552854331/1125899906842624",
+          "total": "40515977272693003/1125899906842624",
+          "witness_sha256": "9400049f018bfbd2cd28ad765475eb9166556faf4e40f39e1f4a33cc36aacaac"
+        },
+        "gain": "40515977272693003/576460752303423488",
+        "recovery": "-975/16384",
+        "recovery_deletion": {
+          "count": 112,
+          "excess": "527/32",
+          "removed": "975/32",
+          "status": "erasable",
+          "survives": 111,
+          "threshold": "1/8",
+          "total": "975/32",
+          "witness_sha256": "dd06a47c378a50c2c89cf5418db7c24f57da050fccdebb550643154a00ede1ea"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.ants_primary_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": 103,
+          "excess": "7121668754500465/562949953421312",
+          "removed": "17522520987680109/562949953421312",
+          "status": "erasable",
+          "survives": 102,
+          "threshold": "25244786973737/140737488355328",
+          "total": "35001882478931261/1125899906842624",
+          "witness_sha256": "422f4b1250004bfd2b51ba0a12828ca01e1ecfa49ccda24841e498aba02eabd3"
+        },
+        "gain": "35001882478931261/576460752303423488",
+        "recovery": "-213/4096",
+        "recovery_deletion": {
+          "count": 83,
+          "excess": "17/2",
+          "removed": "853/32",
+          "status": "erasable",
+          "survives": 82,
+          "threshold": "7/32",
+          "total": "213/8",
+          "witness_sha256": "e14e7126324ce9eaba5529fbb9d8f1fda21f24737770d2b533e5792d91e97c2c"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.ants_primary_stress"
+      }
+    },
+    "question": "Does calibrating contact marks improve reserve activation across encounter rates and worker removals?",
+    "recovery": "Mean backlog over the first four ticks from the removal or sham checkpoint.",
+    "study": "07.primary",
+    "unit": "task ticks plus deployment cost per tick"
+  },
+  "second": {
+    "phases": {
+      "mechanism": {
+        "break_even": null,
+        "deletion": {
+          "count": null,
+          "excess": "16503247823086576881/288230376151711744",
+          "removed": "28361869013328430321/288230376151711744",
+          "status": "uniform",
+          "survives": 511,
+          "threshold": "1447585594511945/18014398509481984",
+          "total": "28361869013328430321/288230376151711744",
+          "witness_sha256": "cdf64bd67d5349d28f8f7490069f80370e38dec0b058f934b5cbd27a9ba35927"
+        },
+        "gain": "28361869013328430321/147573952589676412928",
+        "recovery": "-384006928227124207/576460752303423488",
+        "recovery_deletion": {
+          "count": null,
+          "excess": "307145494586667759/1125899906842624",
+          "removed": "384006928227124207/1125899906842624",
+          "status": "uniform",
+          "survives": 511,
+          "threshold": "300239975158033/2251799813685248",
+          "total": "384006928227124207/1125899906842624",
+          "witness_sha256": "7b47bd0c02961e5fe7541cf7e48285e1d81cf0674e0c26f614e752b8bc4da5e7"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.ants_second_mechanism"
+      },
+      "restored": {
+        "break_even": null,
+        "deletion": {
+          "count": null,
+          "excess": "6116402991069404617/144115188075855872",
+          "removed": "27461921133504745929/144115188075855872",
+          "status": "uniform",
+          "survives": 511,
+          "threshold": "20845232560972013/72057594037927936",
+          "total": "27461921133504745929/144115188075855872",
+          "witness_sha256": "3a32320686796c970461ae5a891d563ffb81f38470c8adb54676130cfa15cdb4"
+        },
+        "gain": "27461921133504745929/73786976294838206464",
+        "recovery": "-18682432454208608915/18446744073709551616",
+        "recovery_deletion": {
+          "count": null,
+          "excess": "7153217408140138131/36028797018963968",
+          "removed": "18682432454208608915/36028797018963968",
+          "status": "uniform",
+          "survives": 511,
+          "threshold": "11258999068426241/18014398509481984",
+          "total": "18682432454208608915/36028797018963968",
+          "witness_sha256": "14fa63d065b13dad545cecafb19f4254769706e0165329d8927eeed283e81435"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.ants_second_restored"
+      },
+      "stress": {
+        "break_even": null,
+        "deletion": {
+          "count": null,
+          "excess": "5783908664294394277/144115188075855872",
+          "removed": "43072684184721558949/144115188075855872",
+          "status": "uniform",
+          "survives": 511,
+          "threshold": "36414819844167153/72057594037927936",
+          "total": "43072684184721558949/144115188075855872",
+          "witness_sha256": "28ac256b7a05a59c28da191548831a5f30ccbc23c79da61f09d304174e0f341a"
+        },
+        "gain": "43072684184721558949/73786976294838206464",
+        "recovery": "-22135192168525987799/18446744073709551616",
+        "recovery_deletion": {
+          "count": null,
+          "excess": "6762905440434695127/36028797018963968",
+          "removed": "22135192168525987799/36028797018963968",
+          "status": "uniform",
+          "survives": 511,
+          "threshold": "15011998757901653/18014398509481984",
+          "total": "22135192168525987799/36028797018963968",
+          "witness_sha256": "7e08aba2692929ad16713359746f2442247a8131766241fa42255e3d3e0fb294"
+        },
+        "regime": "proposal",
+        "theorem": "StudyMargins.ants_second_stress"
+      }
+    },
+    "question": "Can fresh inspections reduce the cost of following persistent trails when a route deteriorates?",
+    "recovery": "Mean opportunity loss in the first six ticks following the obstruction.",
+    "study": "07.second",
+    "unit": "resource units foregone per tick"
+  }
+}
