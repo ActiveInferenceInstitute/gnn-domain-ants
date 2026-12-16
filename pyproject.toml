@@ -1,7 +1,7 @@
 [project]
 name = "gnn-domain-ants"
 description = "Task switching and reserve labor in ant colonies"
-version = "2026.12.16.dev10"
+version = "2026.12.16"
 requires-python = ">=3.14"
 dependencies = []
 license = "Apache-2.0"

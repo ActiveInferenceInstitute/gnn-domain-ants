@@ -1,0 +1,406 @@
+{
+  "arms": [
+    "trail_following",
+    "inspection_blend"
+  ],
+  "cells": [
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.12,
+      "decisive": 512,
+      "gain": [
+        0.5837437220982143,
+        0.0009500216719979836
+      ],
+      "rows_sha256": "46c206a5b0dd88e5040e2602729e806c9c5ccbc5ad2f9baa8847bd9e5af651e0",
+      "value": 0.93,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.12,
+      "decisive": 512,
+      "gain": [
+        0.5033447265625001,
+        0.0008616579473110218
+      ],
+      "rows_sha256": "ef248e2c585c420789106e3489fcc1b35b31e7650de03efa2c06fcfb47edde94",
+      "value": 0.905,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.08039899553571422,
+          0.0003826212796478828
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.12,
+      "decisive": 512,
+      "gain": [
+        0.4600969587053572,
+        0.0008071681225432685
+      ],
+      "rows_sha256": "2f1e91403fb750807b45d51b75aceec6542d6eb9f086497750e48e4732424cbd",
+      "value": 0.88,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.12364676339285709,
+          0.0005049243294152242
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.12,
+      "decisive": 512,
+      "gain": [
+        0.3716692243303572,
+        0.0007462514815287089
+      ],
+      "rows_sha256": "03ced85789485970c25a3692676dcd9ad0b741aeda4a2debefad749424193cf6",
+      "value": 0.855,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.2120744977678571,
+          0.0005805256472753975
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": null,
+      "context": 0.12,
+      "decisive": 512,
+      "gain": [
+        0.3721784319196429,
+        0.0007154246024494551
+      ],
+      "rows_sha256": "d5b8e97e6b76c81d95d39198dc2366c6a0fba436ae73b8581df85a839761587e",
+      "value": 0.83,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.2115652901785714,
+          0.0006261864621263493
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 475,
+          "observation": 512,
+          "output": 475,
+          "output_without_score": 0,
+          "score": 475,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.12028808593750001,
+          0.003045490175051529
+        ]
+      },
+      "context": 0.25,
+      "decisive": 512,
+      "gain": [
+        0.4634556361607143,
+        0.003109339361271843
+      ],
+      "rows_sha256": "e221cf9e279577e8fcd53fe806432e1efca710b4ac858a78e20339546734d61c",
+      "value": 0.93,
+      "within_context": {
+        "changed": {
+          "gain": 0,
+          "observation": 0,
+          "output": 0,
+          "output_without_score": 0,
+          "score": 0,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 0
+        },
+        "delta": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 477,
+          "observation": 512,
+          "output": 477,
+          "output_without_score": 0,
+          "score": 477,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.11729910714285714,
+          0.0030233665540442037
+        ]
+      },
+      "context": 0.25,
+      "decisive": 512,
+      "gain": [
+        0.38604561941964294,
+        0.003096176228628016
+      ],
+      "rows_sha256": "b9accfa8fdfdde4bd7057a5792b2cfbf82517c7a4eac8c0ad244ea2ad4d30691",
+      "value": 0.905,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.07741001674107137,
+          0.001040922625875755
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 466,
+          "observation": 512,
+          "output": 466,
+          "output_without_score": 0,
+          "score": 466,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.11237444196428571,
+          0.0030548271386019103
+        ]
+      },
+      "context": 0.25,
+      "decisive": 512,
+      "gain": [
+        0.34772251674107146,
+        0.0031101208784284056
+      ],
+      "rows_sha256": "3921e2c8690e901528d6318967722df2f453c4efb10fd4984ccd4b2a45d05189",
+      "value": 0.88,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.1157331194196428,
+          0.0014273856525132277
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 460,
+          "observation": 512,
+          "output": 460,
+          "output_without_score": 0,
+          "score": 460,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.10826939174107143,
+          0.003045828480652923
+        ]
+      },
+      "context": 0.25,
+      "decisive": 512,
+      "gain": [
+        0.26339983258928573,
+        0.0030936649582532765
+      ],
+      "rows_sha256": "817160046317179217958877425b001d3783ff1cf13e6dac32f75d90fcfb1d8c",
+      "value": 0.855,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.20005580357142852,
+          0.0016369566746513378
+        ]
+      }
+    },
+    {
+      "arms_differ": 512,
+      "between_contexts": {
+        "changed": {
+          "gain": 452,
+          "observation": 512,
+          "output": 452,
+          "output_without_score": 0,
+          "score": 452,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.10231584821428572,
+          0.002988926489526643
+        ]
+      },
+      "context": 0.25,
+      "decisive": 512,
+      "gain": [
+        0.2698625837053572,
+        0.0030264272571080904
+      ],
+      "rows_sha256": "b5ae854bf8da7cb2e09daac5a6c991a7a581cad9cd8735efa9cc0f03d839abc9",
+      "value": 0.83,
+      "within_context": {
+        "changed": {
+          "gain": 512,
+          "observation": 512,
+          "output": 512,
+          "output_without_score": 0,
+          "score": 512,
+          "score_without_gain": 0,
+          "score_without_output": 0,
+          "strict_rank_flip": 0,
+          "world": 512
+        },
+        "delta": [
+          -0.1935930524553571,
+          0.0017537522274183885
+        ]
+      }
+    }
+  ],
+  "contexts": [
+    0.12,
+    0.25
+  ],
+  "direction": "min",
+  "exploratory": true,
+  "factor": "retention",
+  "interaction": [
+    0.017972237723214293,
+    0.00189117956042203
+  ],
+  "labels": "7dbef83c913c80f39c56b6f7758aa2328a6f947083335919a906408c4654d37b",
+  "levels": [
+    0.93,
+    0.905,
+    0.88,
+    0.855,
+    0.83
+  ],
+  "n": 512,
+  "nuisance": "probe_noise",
+  "protocol": "a29595e5cab1dd4c48446031df1c4aac16ff693500831bde34671154c3db7d4c",
+  "question": "Does faster trail decay matter when private inspections are less reliable?",
+  "registration": "c61eca1a7e117a92ab82aafc009e1199a947c4c8",
+  "schema": "gnn-exploratory-sensitivity/v1",
+  "smoke": false,
+  "study": "07.second",
+  "unit": "resource units foregone per tick"
+}
