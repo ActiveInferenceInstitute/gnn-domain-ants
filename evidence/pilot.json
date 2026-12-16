@@ -1,0 +1,286 @@
+{
+  "config_sha256": "e49647d2dea710d115a53556c617d0e31a81a62c09bfc7eeeeb64cf2bd8b1ae2",
+  "findings": "After active-worker removal, threshold and inferred policies both produced 21 backlog task-ticks while age-only scheduling produced 223.",
+  "fixture": {
+    "arrival_base": [
+      5,
+      5
+    ],
+    "arrival_probability": [
+      0.55,
+      0.55
+    ],
+    "arrival_trials": 2,
+    "baseline_ticks": 40,
+    "cue_cap": 3,
+    "cue_missing_probability": 0.15,
+    "duplicate_probability": 0.55,
+    "earliest_age_ticks": 45,
+    "encounter_rate": 0.65,
+    "followup_ticks": 80,
+    "inactivity_window_ticks": 8,
+    "initial_workers_by_zone": [
+      8,
+      8,
+      8
+    ],
+    "recovery_fraction": 0.9,
+    "recovery_window_ticks": 5,
+    "removal_count": 4,
+    "schema": "gnn-ant-labor/experiment-v1",
+    "switch_latency_ticks": 2,
+    "threshold_cue": 3,
+    "workers": 24
+  },
+  "limits": "One constructed colony and seed cannot establish individual or colony-level behavior in real ants.",
+  "lineage_microcase": {
+    "independent_quiet": 0.6923076923076923,
+    "one_quiet": 0.6,
+    "queue_cue": 2,
+    "repeated_quiet": 0.6
+  },
+  "model_sha256": "c1dc01b0d9c97abb4674182c5c4f889578156c75909c93b88cb62de3ee7190ae",
+  "panels": [
+    {
+      "caption": "The local-cue policies accumulated less unfinished work than the age-only policy.",
+      "labels": [
+        "Threshold",
+        "Age-only",
+        "Inferred"
+      ],
+      "title": "Work backlog after active removal",
+      "unit": "task-ticks",
+      "values": [
+        21,
+        223,
+        21
+      ]
+    },
+    {
+      "caption": "Only the age-only policy activated reserve workers after inactive-worker removal.",
+      "labels": [
+        "Threshold active",
+        "Age-only active",
+        "Inferred active",
+        "Threshold inactive",
+        "Age-only inactive",
+        "Inferred inactive"
+      ],
+      "title": "Activation after worker removal",
+      "unit": "workers",
+      "values": [
+        8,
+        8,
+        8,
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "caption": "The threshold and inferred policies kept pace with the shared sham throughput after active-worker removal.",
+      "labels": [
+        "Threshold",
+        "Age-only",
+        "Inferred"
+      ],
+      "title": "Work in first ten follow-up ticks",
+      "unit": "tasks",
+      "values": [
+        125,
+        106,
+        125
+      ]
+    },
+    {
+      "caption": "Age-only scheduling switched workers even when sham handling removed nobody.",
+      "labels": [
+        "Threshold",
+        "Age-only",
+        "Inferred"
+      ],
+      "title": "Task switches after sham",
+      "unit": "switches",
+      "values": [
+        0,
+        8,
+        0
+      ]
+    }
+  ],
+  "public_sha256": "b4d0e67fa0fa1a51e1ea3f8e90ed3efdc5e09ba826f8c42cf10bbe4310e47605",
+  "question": "When do simulated inactive workers begin tasks after active or inactive workers are removed?",
+  "runs": [
+    {
+      "activated": 8,
+      "arm": "active",
+      "arrivals": 973,
+      "backlog_task_ticks": 21,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": 4,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "threshold",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 8,
+      "survivors": 20,
+      "switches": 8,
+      "tasks": 973
+    },
+    {
+      "activated": 0,
+      "arm": "inactive",
+      "arrivals": 973,
+      "backlog_task_ticks": 0,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": null,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "threshold",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 4,
+      "survivors": 20,
+      "switches": 0,
+      "tasks": 973
+    },
+    {
+      "activated": 0,
+      "arm": "sham",
+      "arrivals": 973,
+      "backlog_task_ticks": 0,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": null,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "threshold",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 8,
+      "survivors": 24,
+      "switches": 0,
+      "tasks": 973
+    },
+    {
+      "activated": 8,
+      "arm": "active",
+      "arrivals": 973,
+      "backlog_task_ticks": 223,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": 8,
+      "first_ten_tasks": 106,
+      "inspections": 0,
+      "policy": "age",
+      "recovery_censor_tick": null,
+      "recovery_tick": 12,
+      "reserve_survivors": 8,
+      "survivors": 20,
+      "switches": 8,
+      "tasks": 973
+    },
+    {
+      "activated": 4,
+      "arm": "inactive",
+      "arrivals": 973,
+      "backlog_task_ticks": 0,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": 8,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "age",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 4,
+      "survivors": 20,
+      "switches": 4,
+      "tasks": 973
+    },
+    {
+      "activated": 8,
+      "arm": "sham",
+      "arrivals": 973,
+      "backlog_task_ticks": 0,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": 8,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "age",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 8,
+      "survivors": 24,
+      "switches": 8,
+      "tasks": 973
+    },
+    {
+      "activated": 8,
+      "arm": "active",
+      "arrivals": 973,
+      "backlog_task_ticks": 21,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": 4,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "inferred",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 8,
+      "survivors": 20,
+      "switches": 8,
+      "tasks": 973
+    },
+    {
+      "activated": 0,
+      "arm": "inactive",
+      "arrivals": 973,
+      "backlog_task_ticks": 0,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": null,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "inferred",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 4,
+      "survivors": 20,
+      "switches": 0,
+      "tasks": 973
+    },
+    {
+      "activated": 0,
+      "arm": "sham",
+      "arrivals": 973,
+      "backlog_task_ticks": 0,
+      "baseline_tasks": 500,
+      "final_backlog": 0,
+      "first_activation_tick": null,
+      "first_ten_tasks": 125,
+      "inspections": 0,
+      "policy": "inferred",
+      "recovery_censor_tick": null,
+      "recovery_tick": 5,
+      "reserve_survivors": 8,
+      "survivors": 24,
+      "switches": 0,
+      "tasks": 973
+    }
+  ],
+  "schema": "gnn-ant-labor/pilot-v1",
+  "seed": 17,
+  "short": "Reserve labor in ant colonies",
+  "threshold_and_inferred_public_steps_equal": {
+    "active": true,
+    "inactive": true,
+    "sham": true
+  },
+  "title": "Local evidence and reserve activation after simulated worker removal"
+}

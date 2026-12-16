@@ -1,0 +1,137 @@
+# Interpretation of the original control
+
+Lineage improves the estimated task regime more consistently than colony cost. A move incurs a loss of immediate service, and even correct pressure estimates may leave a shortage when worker skill or readiness limits the response. In this design demand-independent contact counts make it possible to attribute the shuffle contrast to mark content at fixed frequency. In actual colonies contact counts may themselves convey information, and workers may have incomplete cues about ancestry.
+
+The held-out worlds vary regime persistence, worker skill, duplication and mark reliability together. Colony means confound those shifts. The controller observes assignments across tasks and walks a single planned relocation each tick. A decentralized colony may respond asynchronously to local contact and activity, and the current model uses fixed skill profiles rather than learning them. The work-rate recovery window is demand-limited and starts at three ticks by definition, so waiting or low arrivals can move it even if worker response did not improve.
+
+An empirical evaluation would use the archived removal observations for timing and pre-removal activity status [@charbonneau2018data]. To test the mark mechanism prospectively, track task entry and completion separately, retain contact direction and source IDs, and timestamp queues and work availability. Freeze recruitment predictions before post-removal observations, hold out complete colonies, and report uncertainty over colonies. Matching the archive's observed task endpoints is a separate step from measuring or manipulating mark lineage.
+
+# Two linked experiments
+
+The first experiment isolates a mechanism in the original problem. The second asks a distinct question with a new observation and decision model. Both use synthetic worlds. The development sample comprises 64 seeds. Two held-out settings reuse 128 new seeds, so estimates across these settings are dependent. Each contrast uses a single paired difference per world. A world containing multiple agents, events or factorial cells contributes one observation.
+
+## Encounter frequency and mark reliability during reserve activation
+
+Encounter rate can inform task allocation in harvester ants [@gordon1999encounter]. Removal experiments also show that inactive workers can replace active workers [@charbonneau2017reserve]. We ask whether the reliability of encounter marks predicts useful reserve deployment after worker removal when encounter frequency varies independently. The original colony simulation addresses evidence copied from a common source. Here each opportunity can generate at most one independent mark, allowing the reliability question to be examined without duplicate evidence.
+
+At each tick, one of two tasks receives three units of work and the other receives one. A symmetric two-state chain governs the identity of the busier task. Each detected contact emits a binary mark through either a strong or a weak channel. The colony observes the emitted marks, their channel calibrations and local service capacity. It has no direct observation of the arrival state or future work. With mark $m_j$ and correct-label probability $a_j$, the calibrated assignment sends the reserve to the task favored by the sign of
+
+$$
+\sum_j (2m_j-1)\log\frac{a_j}{1-a_j}.
+$$ {#eq:m5ed85cf70021}
+
+The comparator gives each mark one vote. Both retain the previous assignment at a tie. Unfinished work carries forward after service, and switching carries a fixed charge.
+
+Each simulated demand history supplies a fully crossed sparse or dense contact process, a cleaner or noisier weak channel, and an active-removal or sham checkpoint. The eight cells use matched opportunity draws. The primary score averages backlog plus deployment cost across cells and ticks. Early recovery averages backlog over four ticks starting at the checkpoint. We predict the largest calibration benefit when meaningful strong marks coexist with abundant weak marks near chance and service deficits make incorrect deployment costly. Very sparse encounters can leave both rules without enough evidence.
+
+The model assumes calibrated channel classes and pools the reserve's action into one assignment. Validation would combine individual encounter records with the archived worker-removal trajectories [@charbonneau2018data]. Independent annotations would distinguish mark type and subsequent task activity, with repeat contacts clustered by worker pair. Calibration would use separate colonies from the evaluation set. A blinded scorer would compare task-specific recovery after sham and active removal while reporting contact-rate strata and uncertainty in channel reliability.
+
+### Paired estimates
+
+The comparator is equal marks. The proposed rule is calibrated marks. The score measures task ticks plus deployment cost per tick, with lower scores preferred. The difference subtracts the comparator from the proposed rule. The last column counts identical scores.
+
+| Setting | Worlds | Comparator | Proposed | Difference | Paired SE | Ties |
+|:---|---:|---:|---:|---:|---:|---:|
+| Development | 64 | 0.6957 | 0.5922 | -0.1035 | 0.02661 | 3 |
+| Mechanism | 128 | 0.9976 | 0.7249 | -0.2727 | 0.02139 | 0 |
+| Stress | 128 | 6.573 | 6.529 | -0.04409 | 0.0154 | 0 |
+
+Under stress the mean favors the proposed rule. The proposed rule improves the score in 102 stress worlds and worsens it in 26. Stored decision records differ in 128 worlds. The recovery measure is defined as follows. Mean backlog over the first four ticks from the removal or sham checkpoint. Its stress means are 2.642 for the comparator and 2.597 for the proposal.
+
+Two task queues, a pooled reserve and known channel calibration idealize individual behavior.
+
+## Trail-mediated allocation following an obstruction
+
+A persistent trail can direct workers toward a consistently rewarding route. After an obstruction, the same trail can encourage continued allocation to a route whose yield has declined. This study asks whether giving current route inspections weight alongside trail intensity reduces lost collection during a temporary obstruction. It models a foraging choice between two routes, with resource yield as the outcome rather than service of an internal task queue.
+
+One route starts with higher expected yield, with its identity randomized by seed. At a fixed checkpoint its expected yield drops temporarily, allowing the alternative to become more productive. Standardized sentinel trips deposit a signal after each tick. For route $i$, the trail observed at the following tick follows
+
+$$
+\tau_{i,t+1} = \rho\tau_{i,t}+(1-\rho)y_{i,t},
+$$ {#eq:mde9f574012b1}
+
+where $y_{i,t}$ is the route's expected resource yield and $\rho$ is the persistence of the previous trail. The policies can see the current trail and noisy inspection signals but have no access to true yield or the remaining duration of the disruption. The trail policy chooses the strongest trail. The inspection policy also weights the current noisy inspections. Both send the same fixed cohort and face the same obstruction and inspection errors.
+
+The score is expected yield foregone relative to allocating the cohort to the more productive route each tick. The recovery score restricts this comparison to the first six ticks of the obstruction. Strong trail persistence should increase the interval during which a trail points toward the poorer route. An inspection signal should help most during that interval when the yield difference exceeds the error of an inspection. High inspection error could also cause unnecessary switching before or after the obstruction.
+
+Standardized deposition holds trail history fixed across the comparisons. Natural trails change as recruited foragers take the route, which can create reinforcing feedback omitted here. Validation would randomly assign an obstruction to one of two otherwise matched food routes. Independent measurements would track trail strength, recent return loads, route traffic and time to renewed collection. Retention and inspection error would be estimated on separate trials. The held-out test would compare resource collection in the first six observation intervals and assess whether deposition feedback explains deviations from the prediction.
+
+### Paired estimates
+
+The comparator is trail following. The proposed rule is inspection blend. The score measures resource units foregone per tick, with lower scores preferred. The difference subtracts the comparator from the proposed rule. The last column counts identical scores.
+
+| Setting | Worlds | Comparator | Proposed | Difference | Paired SE | Ties |
+|:---|---:|---:|---:|---:|---:|---:|
+| Development | 64 | 0.1089 | 0.03348 | -0.07545 | 0.002018 | 0 |
+| Mechanism | 128 | 0.2232 | 0.02656 | -0.1967 | 0.002177 | 0 |
+| Stress | 128 | 0.5946 | 0.007324 | -0.5873 | 0.001548 | 0 |
+
+Under stress the mean favors the proposed rule. The proposed rule improves the score in 128 stress worlds and worsens it in 0. Stored decision records differ in 128 worlds. The recovery measure is defined as follows. Mean opportunity loss in the first six ticks following the obstruction. Its stress means are 1.25 for the comparator and 0.03092 for the proposal.
+
+Controlled trail deposition omits feedback between each policy's recruitment and pheromone.
+
+## Interpreting the contrasts
+
+In [@fig:paired], a positive value favors the proposed policy after orienting each outcome to its preferred direction. Intervals describe Monte Carlo uncertainty under each specified generator. Reusing a seed across settings need not preserve every draw when program branches change. The intervals do not address model misspecification, repeated comparisons or uncertainty about real population parameters. A tie in a finite simulation leaves open differences on other histories.
+
+![Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.](figures/paired.png){#fig:paired width=100% fig-alt="Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."}
+
+## How the advantage changes under stress
+
+A score improvement counts as a win. We estimate the chance of a decisive pair and, conditional on a difference, the chance of a win. Both probabilities have independent symmetric beta priors with half-unit shapes. The table gives the posterior predictive probability of a win in a fresh simulation under each setting. When every pair ties, the conditional win probability stays at its prior.
+
+For the magnitude comparison we orient each score difference $g$ so positive favors the proposal. We keep the same seed label $i$ across the two settings and calculate
+
+$$
+s_i=g_{i,\mathrm{stress}}-g_{i,\mathrm{mechanism}}.
+$$ {#eq:md0883ca386be}
+
+Shift is the mean of these changes in each study’s own score units. SD is the posterior standard deviation of the mean under uniform simplex weights on the observed seed labels. It describes sensitivity to their relative weights and cannot capture outcomes absent from the simulations.
+
+| Study | Mechanism | Stress | Shift | SD |
+|:---|---:|---:|---:|---:|
+| Reserve | 0.8919 | 0.7915 | −0.2286 | 0.02021 |
+| Trail | 0.9923 | 0.9923 | 0.3907 | 0.002042 |
+
+The reserve cost contrast shrinks under joint stress. On the separate four-tick recovery endpoint with two workers removed, the mean development gain was 0.9375 for chance-level weak marks and 0.1328 for marks with accuracy 0.73. The trail comparison illustrates why the frequency of wins alone is incomplete. Inspection blending wins on every held-out seed in both settings, yet its advantage grows after obstruction. A field comparison would need route-specific yields and encounter identities measured before each allocation.
+
+JAX computes the paired moments and predictive probabilities [@jaxteam]. RxInfer independently fits both probability factors [@bagaev2023]. Both use the same outcome records. Agreement checks the computations, while the simulation assumptions require separate validation.
+
+# Independent validation
+
+Calibration reduced cost in both settings. Its advantage narrowed as contact rate, reliability and removals changed together. The benefit of independent inspection grew when a persistent trail outlasted the route it described. In the following table, study I measures task and movement cost and study II measures resource loss per tick. A positive gain favors the proposed policy. Each row has 512 paired comparisons. SE denotes the Monte Carlo standard error.
+
+| Study and setting | Gain | SE | Wins | Ties | Losses |
+|:---|---:|---:|---:|---:|---:|
+| I · mechanism | 0.2372 | 0.01093 | 429 | 5 | 78 |
+| I · stress | 0.05851 | 0.007205 | 394 | 8 | 110 |
+| II · mechanism | 0.1907 | 0.001235 | 512 | 0 | 0 |
+| II · stress | 0.5811 | 0.001076 | 512 | 0 | 0 |
+
+## Study I. Encounter quality and reserve activation
+
+After experimental removal of active workers, previously inactive workers increased their activity and colonies maintained aggregate activity levels [@charbonneau2017reserve]. The synthetic queues separate two possible contributors to recovery, the amount of replacement labor available and the quality of information used to direct it. The removal study alone cannot identify the assumed reliability of a contact mark.
+
+The independent simulation draws the initial priority from the stationary distribution of the symmetric chain. Separate random streams govern changes of priority, detection, channel identity and mark errors. A given opportunity can therefore be followed across all eight conditions without changing its underlying mark error. An independent evaluator accumulates arrivals minus service for each task and subtracts the lowest cumulative value reached so far, including zero. This recovers the waiting work even when surplus capacity cannot be carried forward. Movement charges enter only after the backlog has been reconstructed.
+
+The development diagnostic holds weak-channel fidelity at either 0.50 or 0.73 and removes zero, two or three active workers per task. It averages the four-tick recovery gain across the two contact rates within a colony. With no removal, each task already has enough service to clear its largest arrival. Any backlog in that condition would indicate a scoring error.
+
+An empirical comparison would estimate channel fidelity from encounters labeled independently of subsequent recruitment. Whole colonies would be held out, and sham and removal periods would share the same observation cadence. Unequal task durations could violate the assumed equivalence between a worker and one unit of service.
+
+Stress changed the mean gain by -0.1787 (paired SE 0.01105). The complete policy outputs differed in 512 mechanism worlds and 512 stress worlds. The recovery endpoint was mean backlog over the first four ticks from the removal or sham checkpoint. Its proposed-minus-comparator contrast was -0.1105 under the mechanism and -0.04736 under stress.
+
+Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.7682 to 0.767.
+
+## Study II. Trail allocation after route disruption
+
+Moving a feeder elicited increased pheromone deposition from ants that experienced the change [@czaczkes2015deposition]. Our obstruction changes route yield while keeping deposition independent of the allocation policy. This isolates the contribution of fresh inspections, although recruitment that alters the subsequent trail could shorten or prolong the observed recovery.
+
+A rectangular reduction in yield has a calculable effect on the trail. During the obstruction, the depression equals the yield drop multiplied by one minus the retention factor raised to the number of completed disrupted trips. After reopening, the accumulated depression decays geometrically. The independent generator evaluates this expression at each decision time. In particular, the first choice after obstruction still sees the original trail. A separate observation stream supplies each route’s private inspection error.
+
+The independent evaluator multiplies the yield gap by the number of foragers sent to the poorer route. This makes a tie costless and exposes the fraction of choices that lose resources. On development draws we cross two retention values with three obstruction depths, including zero. The six-tick contrast measures the value of a faster response, conditional on trail dynamics held common across the two arms.
+
+For a field test, estimate decay from time series following a pause in deposition and estimate inspection error from independently weighed loads. Reserve complete route pairs for evaluation. Measure the latency of the first change in traffic and cumulative load loss separately. Feedback between deposition and recruitment would require a new model of the trail.
+
+Stress changed the mean gain by 0.3904 (paired SE 0.001159). The complete policy outputs differed in 512 mechanism worlds and 512 stress worlds. The recovery endpoint was mean opportunity loss in the first six ticks following the obstruction. Its proposed-minus-comparator contrast was -0.6622 under the mechanism and -1.189 under stress.
+
+Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.9981 to 0.9961.

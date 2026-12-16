@@ -1,0 +1,301 @@
+{
+  "finding": "At cue two, packet counting adds 0.019085 nats of expected log loss on duplicate sources. It switches on a repeated quiet label even when true need is low.",
+  "limitation": "This is a one-decision counterfactual channel with authored class-conditional labels. It neither generates colony trajectories nor calibrates actual encounter behavior.",
+  "measures": {
+    "probability_quiet_high": "3/5",
+    "probability_quiet_low": "2/5",
+    "rows": [
+      {
+        "branches": [
+          {
+            "effort_labels": [
+              false,
+              false
+            ],
+            "posterior_true": "9/17",
+            "scores": {
+              "cue": 0.3333333333333333,
+              "packets": 0.5294117647058824,
+              "unique": 0.5294117647058824
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          },
+          {
+            "effort_labels": [
+              false,
+              true
+            ],
+            "posterior_true": "1/3",
+            "scores": {
+              "cue": 0.3333333333333333,
+              "packets": 0.3333333333333333,
+              "unique": 0.3333333333333333
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          },
+          {
+            "effort_labels": [
+              true,
+              false
+            ],
+            "posterior_true": "1/3",
+            "scores": {
+              "cue": 0.3333333333333333,
+              "packets": 0.3333333333333333,
+              "unique": 0.3333333333333333
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          },
+          {
+            "effort_labels": [
+              true,
+              true
+            ],
+            "posterior_true": "2/11",
+            "scores": {
+              "cue": 0.3333333333333333,
+              "packets": 0.1818181818181818,
+              "unique": 0.1818181818181818
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          }
+        ],
+        "conditional_false_switch_rate": {
+          "cue": "0",
+          "packets": "0",
+          "unique": "0"
+        },
+        "conditional_true_switch_rate": {
+          "cue": "0",
+          "packets": "0",
+          "unique": "0"
+        },
+        "cue": 1,
+        "duplicated_source": false,
+        "log_loss_nats": {
+          "cue": 0.6365141682948128,
+          "packets": 0.6013286435383559,
+          "unique": 0.6013286435383559
+        }
+      },
+      {
+        "branches": [
+          {
+            "effort_labels": [
+              false,
+              false
+            ],
+            "posterior_true": "3/7",
+            "scores": {
+              "cue": 0.3333333333333333,
+              "packets": 0.5294117647058824,
+              "unique": 0.42857142857142855
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          },
+          {
+            "effort_labels": [
+              true,
+              true
+            ],
+            "posterior_true": "1/4",
+            "scores": {
+              "cue": 0.3333333333333333,
+              "packets": 0.1818181818181818,
+              "unique": 0.25
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          }
+        ],
+        "conditional_false_switch_rate": {
+          "cue": "0",
+          "packets": "0",
+          "unique": "0"
+        },
+        "conditional_true_switch_rate": {
+          "cue": "0",
+          "packets": "0",
+          "unique": "0"
+        },
+        "cue": 1,
+        "duplicated_source": true,
+        "log_loss_nats": {
+          "cue": 0.6365141682948128,
+          "packets": 0.6357715911276846,
+          "unique": 0.6186025259902512
+        }
+      },
+      {
+        "branches": [
+          {
+            "effort_labels": [
+              false,
+              false
+            ],
+            "posterior_true": "9/13",
+            "scores": {
+              "cue": 0.5,
+              "packets": 0.6923076923076923,
+              "unique": 0.6923076923076923
+            },
+            "switches": {
+              "cue": false,
+              "packets": true,
+              "unique": true
+            }
+          },
+          {
+            "effort_labels": [
+              false,
+              true
+            ],
+            "posterior_true": "1/2",
+            "scores": {
+              "cue": 0.5,
+              "packets": 0.5,
+              "unique": 0.5
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          },
+          {
+            "effort_labels": [
+              true,
+              false
+            ],
+            "posterior_true": "1/2",
+            "scores": {
+              "cue": 0.5,
+              "packets": 0.5,
+              "unique": 0.5
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          },
+          {
+            "effort_labels": [
+              true,
+              true
+            ],
+            "posterior_true": "4/13",
+            "scores": {
+              "cue": 0.5,
+              "packets": 0.30769230769230765,
+              "unique": 0.30769230769230765
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          }
+        ],
+        "conditional_false_switch_rate": {
+          "cue": "0",
+          "packets": "4/25",
+          "unique": "4/25"
+        },
+        "conditional_true_switch_rate": {
+          "cue": "0",
+          "packets": "9/25",
+          "unique": "9/25"
+        },
+        "cue": 2,
+        "duplicated_source": false,
+        "log_loss_nats": {
+          "cue": 0.6931471805599453,
+          "packets": 0.6536763669285514,
+          "unique": 0.6536763669285514
+        }
+      },
+      {
+        "branches": [
+          {
+            "effort_labels": [
+              false,
+              false
+            ],
+            "posterior_true": "3/5",
+            "scores": {
+              "cue": 0.5,
+              "packets": 0.6923076923076923,
+              "unique": 0.6
+            },
+            "switches": {
+              "cue": false,
+              "packets": true,
+              "unique": false
+            }
+          },
+          {
+            "effort_labels": [
+              true,
+              true
+            ],
+            "posterior_true": "2/5",
+            "scores": {
+              "cue": 0.5,
+              "packets": 0.30769230769230765,
+              "unique": 0.4
+            },
+            "switches": {
+              "cue": false,
+              "packets": false,
+              "unique": false
+            }
+          }
+        ],
+        "conditional_false_switch_rate": {
+          "cue": "0",
+          "packets": "2/5",
+          "unique": "0"
+        },
+        "conditional_true_switch_rate": {
+          "cue": "0",
+          "packets": "3/5",
+          "unique": "0"
+        },
+        "cue": 2,
+        "duplicated_source": true,
+        "log_loss_nats": {
+          "cue": 0.6931471805599453,
+          "packets": 0.6920968666118489,
+          "unique": 0.6730116670092565
+        }
+      }
+    ],
+    "switch_threshold": 0.65
+  },
+  "question": "When both effort labels are possible, can a duplicate cause a switch without adding evidence?",
+  "schema": "gnn-ant-labor/effort-label-stress-v1"
+}

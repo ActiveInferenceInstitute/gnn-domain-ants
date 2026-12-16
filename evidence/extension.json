@@ -1,0 +1,4456 @@
+{
+  "config_sha256": "e49647d2dea710d115a53556c617d0e31a81a62c09bfc7eeeeb64cf2bd8b1ae2",
+  "packet_minus_unique_active_minus_sham": [
+    {
+      "activation_10": {
+        "mean": 0.03125,
+        "se": 0.018042195912175804
+      },
+      "activation_final": {
+        "mean": 0.0,
+        "se": 0.01976423537605237
+      },
+      "backlog": {
+        "mean": -2.375,
+        "se": 6.102509729611253
+      },
+      "repeat_probability": 0
+    },
+    {
+      "activation_10": {
+        "mean": 0.0625,
+        "se": 0.032274861218395144
+      },
+      "activation_final": {
+        "mean": 0.0078125,
+        "se": 0.031184827874838967
+      },
+      "backlog": {
+        "mean": -3.5,
+        "se": 6.10122938431264
+      },
+      "repeat_probability": 0.55
+    },
+    {
+      "activation_10": {
+        "mean": 0.109375,
+        "se": 0.054575778739290565
+      },
+      "activation_final": {
+        "mean": 0.0,
+        "se": 0.03952847075210474
+      },
+      "backlog": {
+        "mean": -29.6875,
+        "se": 22.61170765149476
+      },
+      "repeat_probability": 1
+    }
+  ],
+  "plot": {
+    "caption": "Mean packet-minus-source backlog contrast after subtracting the sham contrast, across 16 matched removal histories.",
+    "labels": [
+      "0",
+      "0.55",
+      "1"
+    ],
+    "title": "Repeat probability and the cost of counting packets",
+    "unit": "task-ticks of backlog",
+    "values": [
+      -2.375,
+      -3.5,
+      -29.6875
+    ]
+  },
+  "repeat_probabilities": [
+    0,
+    0.55,
+    1
+  ],
+  "worlds": [
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 26,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 26,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 26,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 22,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 22,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 22,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 19,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 19,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 19,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 4,
+              "17": 5,
+              "18": 4,
+              "19": 7,
+              "20": 4,
+              "21": 5,
+              "22": 4,
+              "23": 5
+            },
+            "packets": 28
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        12,
+        8,
+        10,
+        13
+      ],
+      "seed": 32,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 804,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 804,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 804,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 669,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 669,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 669,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 560,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 560,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 560,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 865
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 96,
+            "distinct_sources": 54,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "18": 9,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 15,
+            "distinct_sources": 49,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 5,
+              "18": 5,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 54
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 94,
+            "distinct_sources": 51,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 7,
+              "18": 5,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 56
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 96,
+            "distinct_sources": 43,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "18": 9,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 15,
+            "distinct_sources": 41,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 5,
+              "18": 5,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 54
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 94,
+            "distinct_sources": 42,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 7,
+              "18": 5,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 56
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 96,
+            "distinct_sources": 33,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "18": 9,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 15,
+            "distinct_sources": 31,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 5,
+              "18": 5,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 54
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 96,
+            "distinct_sources": 33,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "18": 9,
+              "19": 6,
+              "20": 7,
+              "21": 9,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        9,
+        6,
+        0,
+        15
+      ],
+      "seed": 33,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 811,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 811,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 811,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 664,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 664,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 664,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 838
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 34,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 34,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 34,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 28,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 28,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 28,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 24,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 24,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 18,
+            "distinct_sources": 24,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 8,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 36
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        4,
+        2,
+        5,
+        12
+      ],
+      "seed": 34,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 776,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 776,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 776,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 645,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 645,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 645,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 549,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 549,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 549,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 812
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 16,
+            "distinct_sources": 47,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 50
+          },
+          "packets": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 12,
+            "distinct_sources": 42,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 11,
+              "19": 5,
+              "20": 6,
+              "21": 7,
+              "22": 9,
+              "23": 5
+            },
+            "packets": 46
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 12,
+            "distinct_sources": 42,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 11,
+              "19": 5,
+              "20": 6,
+              "21": 7,
+              "22": 9,
+              "23": 5
+            },
+            "packets": 46
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 16,
+            "distinct_sources": 39,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 50
+          },
+          "packets": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 12,
+            "distinct_sources": 35,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 11,
+              "19": 5,
+              "20": 6,
+              "21": 7,
+              "22": 9,
+              "23": 5
+            },
+            "packets": 46
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 13,
+            "distinct_sources": 36,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 5
+            },
+            "packets": 47
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 16,
+            "distinct_sources": 33,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 50
+          },
+          "packets": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 12,
+            "distinct_sources": 30,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 11,
+              "19": 5,
+              "20": 6,
+              "21": 7,
+              "22": 9,
+              "23": 5
+            },
+            "packets": 46
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 16,
+            "distinct_sources": 33,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 50
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        13,
+        9,
+        8,
+        6
+      ],
+      "seed": 35,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 793,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 793,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 793,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 663,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 663,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 663,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 562,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 562,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 562,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 846
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.5,
+            "activation_final": 1.0,
+            "backlog": 617,
+            "distinct_sources": 82,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 13,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 9,
+              "23": 11
+            },
+            "packets": 89
+          },
+          "packets": {
+            "activation_10": 0.75,
+            "activation_final": 1.0,
+            "backlog": 615,
+            "distinct_sources": 76,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 10,
+              "23": 8
+            },
+            "packets": 82
+          },
+          "unique": {
+            "activation_10": 0.625,
+            "activation_final": 1.0,
+            "backlog": 616,
+            "distinct_sources": 81,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 13,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 9,
+              "23": 8
+            },
+            "packets": 87
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.5,
+            "activation_final": 1.0,
+            "backlog": 617,
+            "distinct_sources": 67,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 13,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 9,
+              "23": 11
+            },
+            "packets": 89
+          },
+          "packets": {
+            "activation_10": 0.75,
+            "activation_final": 1.0,
+            "backlog": 615,
+            "distinct_sources": 62,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 10,
+              "23": 8
+            },
+            "packets": 82
+          },
+          "unique": {
+            "activation_10": 0.625,
+            "activation_final": 1.0,
+            "backlog": 616,
+            "distinct_sources": 65,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 13,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 9,
+              "23": 8
+            },
+            "packets": 87
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.5,
+            "activation_final": 1.0,
+            "backlog": 617,
+            "distinct_sources": 54,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 13,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 9,
+              "23": 11
+            },
+            "packets": 89
+          },
+          "packets": {
+            "activation_10": 0.75,
+            "activation_final": 1.0,
+            "backlog": 615,
+            "distinct_sources": 51,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 10,
+              "23": 8
+            },
+            "packets": 82
+          },
+          "unique": {
+            "activation_10": 0.5,
+            "activation_final": 1.0,
+            "backlog": 617,
+            "distinct_sources": 54,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 13,
+              "18": 9,
+              "19": 16,
+              "20": 9,
+              "21": 14,
+              "22": 9,
+              "23": 11
+            },
+            "packets": 89
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        1,
+        3,
+        10,
+        9
+      ],
+      "seed": 36,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 784,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 784,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 784,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 658,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 658,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 658,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 562,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 562,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 562,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 821
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 38,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 40
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 29,
+            "distinct_sources": 33,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 4
+            },
+            "packets": 36
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 29,
+            "distinct_sources": 33,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 4
+            },
+            "packets": 36
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 29,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 40
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 29,
+            "distinct_sources": 25,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 4
+            },
+            "packets": 36
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 29,
+            "distinct_sources": 25,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 4
+            },
+            "packets": 36
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 23,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 40
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 29,
+            "distinct_sources": 22,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 4
+            },
+            "packets": 36
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 23,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 9,
+              "18": 5,
+              "19": 6,
+              "20": 5,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 40
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        5,
+        1,
+        0,
+        2
+      ],
+      "seed": 37,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 799,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 799,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 799,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 658,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 658,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 658,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.625,
+            "backlog": 31,
+            "distinct_sources": 369,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 28,
+              "17": 12,
+              "19": 13,
+              "21": 12,
+              "23": 14
+            },
+            "packets": 431
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 75,
+            "distinct_sources": 103,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 15,
+              "17": 13,
+              "18": 11,
+              "19": 13,
+              "20": 13,
+              "21": 12,
+              "22": 36,
+              "23": 14
+            },
+            "packets": 113
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.875,
+            "backlog": 25,
+            "distinct_sources": 150,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 28,
+              "17": 13,
+              "18": 11,
+              "19": 13,
+              "21": 12,
+              "22": 26,
+              "23": 14
+            },
+            "packets": 179
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.625,
+            "backlog": 31,
+            "distinct_sources": 316,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 28,
+              "17": 12,
+              "19": 13,
+              "21": 12,
+              "23": 14
+            },
+            "packets": 431
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 75,
+            "distinct_sources": 87,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 15,
+              "17": 13,
+              "18": 11,
+              "19": 13,
+              "20": 13,
+              "21": 12,
+              "22": 36,
+              "23": 14
+            },
+            "packets": 113
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.75,
+            "backlog": 26,
+            "distinct_sources": 231,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 14,
+              "17": 12,
+              "19": 13,
+              "21": 12,
+              "22": 26,
+              "23": 14
+            },
+            "packets": 333
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.625,
+            "backlog": 31,
+            "distinct_sources": 266,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 28,
+              "17": 12,
+              "19": 13,
+              "21": 12,
+              "23": 14
+            },
+            "packets": 431
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 75,
+            "distinct_sources": 69,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 15,
+              "17": 13,
+              "18": 11,
+              "19": 13,
+              "20": 13,
+              "21": 12,
+              "22": 36,
+              "23": 14
+            },
+            "packets": 113
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.625,
+            "backlog": 31,
+            "distinct_sources": 266,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 28,
+              "17": 12,
+              "19": 13,
+              "21": 12,
+              "23": 14
+            },
+            "packets": 431
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        10,
+        4,
+        5,
+        8
+      ],
+      "seed": 38,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 660,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 660,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 660,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 558,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 558,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 558,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 80,
+            "distinct_sources": 103,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 33,
+              "23": 11
+            },
+            "packets": 110
+          },
+          "packets": {
+            "activation_10": 0.75,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 65,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 11,
+              "18": 7,
+              "19": 11,
+              "20": 7,
+              "21": 8,
+              "22": 9,
+              "23": 10
+            },
+            "packets": 76
+          },
+          "unique": {
+            "activation_10": 0.5,
+            "activation_final": 0.875,
+            "backlog": 25,
+            "distinct_sources": 74,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 11,
+              "18": 7,
+              "19": 11,
+              "20": 7,
+              "21": 9,
+              "23": 11
+            },
+            "packets": 83
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 80,
+            "distinct_sources": 84,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 33,
+              "23": 11
+            },
+            "packets": 110
+          },
+          "packets": {
+            "activation_10": 0.75,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 53,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 11,
+              "18": 7,
+              "19": 11,
+              "20": 7,
+              "21": 8,
+              "22": 9,
+              "23": 10
+            },
+            "packets": 76
+          },
+          "unique": {
+            "activation_10": 0.375,
+            "activation_final": 1.0,
+            "backlog": 26,
+            "distinct_sources": 73,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 7,
+              "21": 11,
+              "22": 10,
+              "23": 11
+            },
+            "packets": 100
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 80,
+            "distinct_sources": 65,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 33,
+              "23": 11
+            },
+            "packets": 110
+          },
+          "packets": {
+            "activation_10": 0.75,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 44,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 11,
+              "18": 7,
+              "19": 11,
+              "20": 7,
+              "21": 8,
+              "22": 9,
+              "23": 10
+            },
+            "packets": 76
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 80,
+            "distinct_sources": 65,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 33,
+              "23": 11
+            },
+            "packets": 110
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        9,
+        5,
+        1,
+        14
+      ],
+      "seed": 39,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 666,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 666,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 666,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 555,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 555,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 555,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 823
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 19,
+            "distinct_sources": 72,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 11,
+              "23": 8
+            },
+            "packets": 78
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 69,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 7,
+              "23": 8
+            },
+            "packets": 74
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 69,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 7,
+              "23": 8
+            },
+            "packets": 74
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 19,
+            "distinct_sources": 66,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 11,
+              "23": 8
+            },
+            "packets": 78
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 63,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 7,
+              "23": 8
+            },
+            "packets": 74
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 63,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 7,
+              "23": 8
+            },
+            "packets": 74
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 19,
+            "distinct_sources": 50,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 11,
+              "23": 8
+            },
+            "packets": 78
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 48,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 7,
+              "23": 8
+            },
+            "packets": 74
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 1.0,
+            "backlog": 19,
+            "distinct_sources": 50,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 9,
+              "17": 8,
+              "18": 9,
+              "19": 8,
+              "20": 9,
+              "21": 8,
+              "22": 11,
+              "23": 8
+            },
+            "packets": 78
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        7,
+        12,
+        1,
+        0
+      ],
+      "seed": 40,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 815,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 815,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 815,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 676,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 676,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 676,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 848
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 51,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 51,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 51,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 43,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 43,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 43,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 35,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 35,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 35,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 8,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 9,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 55
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        4,
+        1,
+        2,
+        8
+      ],
+      "seed": 41,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 803,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 803,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 803,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 680,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 680,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 680,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 568,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 833
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.625,
+            "activation_final": 0.875,
+            "backlog": 13,
+            "distinct_sources": 54,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 11,
+              "22": 7,
+              "23": 11
+            },
+            "packets": 56
+          },
+          "packets": {
+            "activation_10": 0.625,
+            "activation_final": 0.625,
+            "backlog": 10,
+            "distinct_sources": 302,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 5,
+              "22": 7
+            },
+            "packets": 356
+          },
+          "unique": {
+            "activation_10": 0.625,
+            "activation_final": 0.625,
+            "backlog": 10,
+            "distinct_sources": 302,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 5,
+              "22": 7
+            },
+            "packets": 356
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.625,
+            "activation_final": 0.875,
+            "backlog": 13,
+            "distinct_sources": 43,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 11,
+              "22": 7,
+              "23": 11
+            },
+            "packets": 56
+          },
+          "packets": {
+            "activation_10": 0.625,
+            "activation_final": 0.625,
+            "backlog": 10,
+            "distinct_sources": 259,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 5,
+              "22": 7
+            },
+            "packets": 356
+          },
+          "unique": {
+            "activation_10": 0.625,
+            "activation_final": 0.625,
+            "backlog": 10,
+            "distinct_sources": 259,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 5,
+              "22": 7
+            },
+            "packets": 356
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.625,
+            "activation_final": 0.875,
+            "backlog": 13,
+            "distinct_sources": 38,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 11,
+              "22": 7,
+              "23": 11
+            },
+            "packets": 56
+          },
+          "packets": {
+            "activation_10": 0.625,
+            "activation_final": 0.625,
+            "backlog": 10,
+            "distinct_sources": 234,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 5,
+              "22": 7
+            },
+            "packets": 356
+          },
+          "unique": {
+            "activation_10": 0.625,
+            "activation_final": 0.875,
+            "backlog": 13,
+            "distinct_sources": 38,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 11,
+              "22": 7,
+              "23": 11
+            },
+            "packets": 56
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        4,
+        0,
+        7,
+        10
+      ],
+      "seed": 42,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 782,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 782,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 782,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 656,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 656,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 656,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 828
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 39,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 42
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 37,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 5,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 40
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 37,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 5,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 40
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 33,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 42
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 31,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 5,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 40
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 31,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 5,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 40
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 27,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 42
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 25,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 5,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 40
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 25,
+            "distinct_sources": 27,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "18": 6,
+              "19": 7,
+              "20": 6,
+              "21": 7,
+              "22": 6,
+              "23": 9
+            },
+            "packets": 42
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        14,
+        13,
+        15,
+        4
+      ],
+      "seed": 43,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 801,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 801,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 801,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 674,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 674,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 674,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 561,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 561,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 561,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 844
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 25,
+            "distinct_sources": 50,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 7,
+              "20": 9,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 56
+          },
+          "packets": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 18,
+            "distinct_sources": 40,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 5,
+              "20": 9,
+              "21": 5,
+              "22": 6,
+              "23": 8
+            },
+            "packets": 46
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 21,
+            "distinct_sources": 45,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 5,
+              "20": 9,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 51
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 25,
+            "distinct_sources": 40,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 7,
+              "20": 9,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 56
+          },
+          "packets": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 18,
+            "distinct_sources": 34,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 5,
+              "20": 9,
+              "21": 5,
+              "22": 6,
+              "23": 8
+            },
+            "packets": 46
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 21,
+            "distinct_sources": 37,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 5,
+              "20": 9,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 51
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 25,
+            "distinct_sources": 35,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 7,
+              "20": 9,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 56
+          },
+          "packets": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 18,
+            "distinct_sources": 31,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 5,
+              "20": 9,
+              "21": 5,
+              "22": 6,
+              "23": 8
+            },
+            "packets": 46
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 25,
+            "distinct_sources": 35,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 6,
+              "17": 7,
+              "19": 7,
+              "20": 9,
+              "21": 7,
+              "22": 6,
+              "23": 7
+            },
+            "packets": 56
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        14,
+        4,
+        10,
+        15
+      ],
+      "seed": 44,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 786,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 649,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 649,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 649,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 564,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 825
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 17,
+            "distinct_sources": 44,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 8,
+              "23": 6
+            },
+            "packets": 49
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 13,
+            "distinct_sources": 38,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 5,
+              "19": 7,
+              "20": 7,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 41
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 13,
+            "distinct_sources": 38,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 5,
+              "19": 7,
+              "20": 7,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 41
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 17,
+            "distinct_sources": 36,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 8,
+              "23": 6
+            },
+            "packets": 49
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 13,
+            "distinct_sources": 31,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 5,
+              "19": 7,
+              "20": 7,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 41
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 17,
+            "distinct_sources": 36,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 8,
+              "23": 6
+            },
+            "packets": 49
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 17,
+            "distinct_sources": 29,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 8,
+              "23": 6
+            },
+            "packets": 49
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 13,
+            "distinct_sources": 26,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 5,
+              "19": 7,
+              "20": 7,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 41
+          },
+          "unique": {
+            "activation_10": 0.875,
+            "activation_final": 0.875,
+            "backlog": 17,
+            "distinct_sources": 29,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 7,
+              "17": 6,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 8,
+              "23": 6
+            },
+            "packets": 49
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        0,
+        12,
+        7,
+        1
+      ],
+      "seed": 45,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 765,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 765,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 765,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 636,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 636,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 636,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 546,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 546,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 546,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 802
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 370,
+            "distinct_sources": 109,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 12,
+              "23": 11
+            },
+            "packets": 120
+          },
+          "packets": {
+            "activation_10": 0.5,
+            "activation_final": 0.625,
+            "backlog": 15,
+            "distinct_sources": 333,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 11,
+              "17": 7,
+              "19": 9,
+              "21": 10,
+              "23": 9
+            },
+            "packets": 392
+          },
+          "unique": {
+            "activation_10": 0.375,
+            "activation_final": 0.875,
+            "backlog": 29,
+            "distinct_sources": 187,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 25,
+              "17": 7,
+              "18": 23,
+              "19": 9,
+              "20": 23,
+              "22": 25,
+              "23": 9
+            },
+            "packets": 221
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 370,
+            "distinct_sources": 84,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 12,
+              "23": 11
+            },
+            "packets": 120
+          },
+          "packets": {
+            "activation_10": 0.5,
+            "activation_final": 0.625,
+            "backlog": 15,
+            "distinct_sources": 279,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 11,
+              "17": 7,
+              "19": 9,
+              "21": 10,
+              "23": 9
+            },
+            "packets": 392
+          },
+          "unique": {
+            "activation_10": 0.125,
+            "activation_final": 1.0,
+            "backlog": 34,
+            "distinct_sources": 195,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 25,
+              "17": 7,
+              "18": 25,
+              "19": 26,
+              "20": 25,
+              "21": 26,
+              "22": 25,
+              "23": 24
+            },
+            "packets": 284
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 370,
+            "distinct_sources": 63,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 12,
+              "23": 11
+            },
+            "packets": 120
+          },
+          "packets": {
+            "activation_10": 0.5,
+            "activation_final": 0.625,
+            "backlog": 15,
+            "distinct_sources": 242,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 11,
+              "17": 7,
+              "19": 9,
+              "21": 10,
+              "23": 9
+            },
+            "packets": 392
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 1.0,
+            "backlog": 370,
+            "distinct_sources": 63,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 12,
+              "17": 11,
+              "18": 12,
+              "19": 11,
+              "20": 13,
+              "21": 11,
+              "22": 12,
+              "23": 11
+            },
+            "packets": 120
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        7,
+        1,
+        9,
+        12
+      ],
+      "seed": 46,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 791,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 791,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 791,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 653,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 653,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 653,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 556,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 556,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 556,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 835
+          }
+        }
+      ]
+    },
+    {
+      "active": [
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 56,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 43,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 10,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 50
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 43,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 10,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 50
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 48,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 37,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 10,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 50
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 48,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 32,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          },
+          "packets": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 16,
+            "distinct_sources": 29,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 5,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 10,
+              "21": 6,
+              "22": 5,
+              "23": 6
+            },
+            "packets": 50
+          },
+          "unique": {
+            "activation_10": 1.0,
+            "activation_final": 1.0,
+            "backlog": 22,
+            "distinct_sources": 32,
+            "effort_labels": 0,
+            "first_task_ticks": {
+              "16": 10,
+              "17": 6,
+              "18": 7,
+              "19": 6,
+              "20": 7,
+              "21": 6,
+              "22": 7,
+              "23": 6
+            },
+            "packets": 58
+          }
+        }
+      ],
+      "eligible_reserves": [
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "removed": [
+        2,
+        6,
+        8,
+        1
+      ],
+      "seed": 47,
+      "sham": [
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 804,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 804,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 804,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 676,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 676,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 676,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          }
+        },
+        {
+          "cue": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 569,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "packets": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 569,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          },
+          "unique": {
+            "activation_10": 0.0,
+            "activation_final": 0.0,
+            "backlog": 0,
+            "distinct_sources": 569,
+            "effort_labels": 0,
+            "first_task_ticks": {},
+            "packets": 834
+          }
+        }
+      ]
+    }
+  ]
+}

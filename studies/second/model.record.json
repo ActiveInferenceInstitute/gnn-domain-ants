@@ -1,0 +1,360 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "route_yield",
+        ">",
+        "route_signals"
+      ],
+      [
+        "route_signals",
+        ">",
+        "forager_allocation"
+      ],
+      [
+        "forager_allocation",
+        ">",
+        "outcome"
+      ],
+      [
+        "route_yield",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "route_signals=observe(route_yield)\nforager_allocation=decide(route_signals)\noutcome=score(route_yield,forager_allocation)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "advantaged": 0.88,
+      "alternative": 0.59,
+      "disruption": 10,
+      "duration": 8,
+      "foragers": 5,
+      "obstruction": 0.45,
+      "probe_noise": 0.12,
+      "probe_weight": 0.72,
+      "retention": 0.83,
+      "ticks": 28
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Can fresh inspections reduce the cost of following persistent trails when a route deteriorates? Blend persistent trail intensity with fresh private route inspections. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Trail allocation after route disruption",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 0,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "forager_allocation": "Action",
+      "outcome": "Outcome",
+      "route_signals": "Observation",
+      "route_yield": "HiddenState"
+    },
+    "passive_model": false,
+    "state_factors": [],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "route_yield",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "route_signals",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "forager_allocation",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Can fresh inspections reduce the cost of following persistent trails when a route deteriorates? Blend persistent trail intensity with fresh private route inspections. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "route_yield"
+        ],
+        "targets": [
+          "route_signals"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "route_signals"
+        ],
+        "targets": [
+          "forager_allocation"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "forager_allocation"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "route_yield"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Trail allocation after route disruption",
+    "ontology": {
+      "forager_allocation": "Action",
+      "outcome": "Outcome",
+      "route_signals": "Observation",
+      "route_yield": "HiddenState"
+    },
+    "parameters": [
+      {
+        "name": "ticks",
+        "section": "InitialParameterization",
+        "value": 28
+      },
+      {
+        "name": "disruption",
+        "section": "InitialParameterization",
+        "value": 10
+      },
+      {
+        "name": "duration",
+        "section": "InitialParameterization",
+        "value": 8
+      },
+      {
+        "name": "foragers",
+        "section": "InitialParameterization",
+        "value": 5
+      },
+      {
+        "name": "advantaged",
+        "section": "InitialParameterization",
+        "value": 0.88
+      },
+      {
+        "name": "alternative",
+        "section": "InitialParameterization",
+        "value": 0.59
+      },
+      {
+        "name": "obstruction",
+        "section": "InitialParameterization",
+        "value": 0.45
+      },
+      {
+        "name": "retention",
+        "section": "InitialParameterization",
+        "value": 0.83
+      },
+      {
+        "name": "probe_noise",
+        "section": "InitialParameterization",
+        "value": 0.12
+      },
+      {
+        "name": "probe_weight",
+        "section": "InitialParameterization",
+        "value": 0.72
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "route_signals=observe(route_yield)\nforager_allocation=decide(route_signals)\noutcome=score(route_yield,forager_allocation)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "route_yield",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "route_signals",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "forager_allocation",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1286,
+    "name": "model.gnn.md",
+    "sha256": "sha256:1197a75f91b30bf48cde1fa69d620da08ebb376f763656308580a7b85c59e25e"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "case": "07-ant-labor",
+  "metrics": {
+    "first_posterior": 0.702702702703,
+    "last_posterior": 0.358790771679,
+    "prediction": 0.664864864865,
+    "sequence_probability": 0.181008
+  },
+  "repository": "gnn-ant-labor",
+  "schema": "gnn-research/reference-v1",
+  "source_sha256": "50fe7be39f66797b1feb0c5efd0c9de06506f53e77a3f7e0318aa09fe712c910",
+  "stage": "synthetic"
+}

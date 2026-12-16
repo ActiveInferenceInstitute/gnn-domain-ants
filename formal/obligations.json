@@ -1,0 +1,18 @@
+{
+  "primary": {
+    "assumptions": "(arrive queue capacity : ℕ)",
+    "model": "e35daff050ec696de9079be6b450997771dec38d26ff145450f86f35ca9ca8df",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationAnts.reflected_service"
+    ]
+  },
+  "second": {
+    "assumptions": "(best obtained : ℝ) (h : obtained ≤ best)",
+    "model": "1197a75f91b30bf48cde1fa69d620da08ebb376f763656308580a7b85c59e25e",
+    "scope": "Conditional arithmetic or set identity. The executable implementation and scientific premises require separate checks.",
+    "theorems": [
+      "ValidationAnts.lost_yield_nonnegative"
+    ]
+  }
+}

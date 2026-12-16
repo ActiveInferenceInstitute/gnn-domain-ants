@@ -1,0 +1,21 @@
+{
+  "schema": "gnn-ant-labor/experiment-v1",
+  "workers": 24,
+  "initial_workers_by_zone": [8, 8, 8],
+  "baseline_ticks": 40,
+  "followup_ticks": 80,
+  "removal_count": 4,
+  "inactivity_window_ticks": 8,
+  "switch_latency_ticks": 2,
+  "arrival_base": [5, 5],
+  "arrival_trials": 2,
+  "arrival_probability": [0.55, 0.55],
+  "cue_cap": 3,
+  "cue_missing_probability": 0.15,
+  "encounter_rate": 0.65,
+  "duplicate_probability": 0.55,
+  "threshold_cue": 3,
+  "earliest_age_ticks": 45,
+  "recovery_window_ticks": 5,
+  "recovery_fraction": 0.9
+}

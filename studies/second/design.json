@@ -1,0 +1,42 @@
+{
+  "action": "forager_allocation",
+  "baseline": "trail_following",
+  "direction": "min",
+  "latent": "route_yield",
+  "limitation": "Controlled trail deposition omits feedback between each policy's recruitment and pheromone.",
+  "mechanism": "Blend persistent trail intensity with fresh private route inspections.",
+  "name": "Trail allocation after route disruption",
+  "observation": "route_signals",
+  "parameters": {
+    "advantaged": 0.88,
+    "alternative": 0.59,
+    "disruption": 10,
+    "duration": 8,
+    "foragers": 5,
+    "obstruction": 0.45,
+    "probe_noise": 0.12,
+    "probe_weight": 0.72,
+    "retention": 0.83,
+    "ticks": 28
+  },
+  "proposal": "inspection_blend",
+  "question": "Can fresh inspections reduce the cost of following persistent trails when a route deteriorates?",
+  "recovery": "Mean opportunity loss in the first six ticks following the obstruction.",
+  "settings": {
+    "development": {
+      "obstruction": 0.37,
+      "retention": 0.68
+    },
+    "mechanism": {
+      "obstruction": 0.45,
+      "retention": 0.83
+    },
+    "stress": {
+      "duration": 12,
+      "obstruction": 0.54,
+      "retention": 0.93
+    }
+  },
+  "stress": "A temporary obstruction lowers yield on the previously better route while pheromone persists.",
+  "unit": "resource units foregone per tick"
+}

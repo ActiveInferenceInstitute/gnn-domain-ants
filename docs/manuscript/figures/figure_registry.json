@@ -1,0 +1,77 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "panel-1.png",
+      "caption": "The local-cue policies accumulated less unfinished work than the age-only policy.",
+      "label": "fig:panel1",
+      "metadata": {
+        "alt_text": "task-ticks. Threshold 21, Age-only 223, Inferred 21."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-2.png",
+      "caption": "Only the age-only policy activated reserve workers after inactive-worker removal.",
+      "label": "fig:panel2",
+      "metadata": {
+        "alt_text": "workers. Threshold active 8, Age-only active 8, Inferred active 8, Threshold inactive 0, Age-only inactive 4, Inferred inactive 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-3.png",
+      "caption": "The threshold and inferred policies kept pace with the shared sham throughput after active-worker removal.",
+      "label": "fig:panel3",
+      "metadata": {
+        "alt_text": "tasks. Threshold 125, Age-only 106, Inferred 125."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-4.png",
+      "caption": "Age-only scheduling switched workers even when sham handling removed nobody.",
+      "label": "fig:panel4",
+      "metadata": {
+        "alt_text": "switches. Threshold 0, Age-only 8, Inferred 0."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-5.png",
+      "caption": "Each bar counts matched series with unequal total backlog after removing active workers.",
+      "label": "fig:panel5",
+      "metadata": {
+        "alt_text": "pairs with different backlog. Fixture 2, Rare cues 2, High demand 3."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-6.png",
+      "caption": "Mean packet-minus-source backlog contrast after subtracting the sham contrast, across 16 matched removal histories.",
+      "label": "fig:panel6",
+      "metadata": {
+        "alt_text": "task-ticks of backlog. 0 −2.375, 0.55 −3.5, 1 −29.688."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "panel-7.png",
+      "caption": "Mean simulation credits per colony across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "label": "fig:panel7",
+      "metadata": {
+        "alt_text": "simulation credits per colony. packets 113.42, lineage 111.98, frequency 125.16, lineage sham 78.202, shuffled 117.13."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "paired.png",
+      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.",
+      "label": "fig:paired",
+      "metadata": {
+        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

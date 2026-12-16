@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: Cite the software commit used for the calculation. The working manuscript
+  is a separate draft.
+title: gnn-domain-ants — Contact reliability and adaptive allocation in simulated
+  ant colonies
+type: software
+authors:
+- name: Active Inference Institute
+license: Apache-2.0
+version: 2026.12.16.dev10
+abstract: Two related questions motivate the simulations. Does calibrating contact
+  marks improve reserve activation across encounter rates and worker removals? Can
+  fresh inspections reduce the cost of following persistent trails when a route deteriorates?
+  We simulate worker reallocation after a common active-worker removal under stochastic
+  demand for two tasks. Workers have unequal skills, can return to reserve, and see
+  noisy task-specific marks whose copies preserve source lineage. A lineage-aware
+  controller improves held-out demand-state Brier loss by 0.04871 relative to packet
+  counting (paired standard error 0.00269, 128 colonies). Its mean queue-and-movement
+  cost is 1.44 simulation credits lower, with paired standard error 1.73. Shuffling
+  task marks while preserving contact frequency and multiplicity increases mean cost
+  by 5.15 credits relative to lineage awareness. An exact-copy posterior identity
+  and a task-flow balance provide analytical checks. The experiment quantifies mechanisms
+  in synthetic colonies and does not use individual ants as simulated replicates.
+  In the second experiment, the proposed rule changes the mean stress score by -0.5873
+  resource units foregone per tick relative to the comparator (paired standard error
+  0.001548).
+
+repository-code: "https://github.com/ActiveInferenceInstitute/gnn-domain-ants"

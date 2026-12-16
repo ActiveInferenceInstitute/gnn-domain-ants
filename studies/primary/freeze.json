@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "equal_marks",
+    "calibrated_marks"
+  ],
+  "design": "f8b80e943f0f88dedd9ee7a8af4bf68cc86fbf1734a9a79874ce841183a1a147",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "task ticks plus deployment cost per tick",
+  "n": 512,
+  "orientation": "min",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "dbb4518c9d2c4ae14432c48a648ae1d0e7812c0e560e173a5f84279358dec2de",
+  "preregistration": "cbc18cafd9cd1af0fe1b3887b48fb26e7b6a2810133af2f4fb7c080ad8e14e02",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Mean backlog over the first four ticks from the removal or sham checkpoint.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "07.primary",
+  "validator": "0b1bc4d0c2943990f078707aa5cf18d47cf24e7ee965b67a9f5871a46f39062f"
+}

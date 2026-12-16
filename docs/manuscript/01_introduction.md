@@ -1,0 +1,17 @@
+# Introduction
+
+Worker-removal experiments motivate a specific account of inactivity as reserve labor. Charbonneau, Sasaki and Dornhaus investigated whether inactive ants take on work after active workers are removed [@charbonneau2017reserve]. Their data archive records endpoints that can be used to align later computational studies with observations [@charbonneau2018data]. In a simulation, the pre-removal history can be shared exactly across arms while the post-removal controller changes.
+
+Encounter rates have been associated with entry into midden work in harvester ants [@gordon1999encounter]. The rate of contacts and the content carried by contacts can both guide a worker. A burst of copied marks may produce many contacts about unchanged evidence, and a plausible account of reallocation must distinguish repetition from independent observations. Bayesian local-observation models have been used to organize simulated ant decisions [@friedman2021inferants]. Here a common allocation rule consumes beliefs produced by several different encounter policies.
+
+The study asks whether lineage improves both state recovery and physical reallocation. It includes a controlled permutation of marks to isolate informational content at fixed contact counts, a count-only control, and a same-checkpoint sham. Task membership, queue service and return to reserve are recorded separately, because a worker assignment is not itself evidence of work completed.
+
+## Contact reliability and changing travel opportunities
+
+Worker-removal experiments document that inactive workers can join active tasks after a disturbance [@charbonneau2017reserve]. Encounter-rate experiments connect local contacts to the initiation of work [@gordon1999encounter]. Together these findings motivate separating how often an ant receives a signal from how useful its content is. The reserve experiment holds the removal and demand draws shared between policies and changes how each channel's marks enter the allocation belief. In the paired runs the calibrated policy improves the mean primary score in all three settings, with a smaller difference under stress than under the mechanism condition. The experiment stipulates known channel quality. It cannot distinguish whether an ant learns reliability, detects channel identity directly, or relies on another correlate of task demand.
+
+The trail experiment shifts the question from reserve labor to allocation between routes after obstruction. Fresh private inspections supplement persistent trail evidence, while modeled deposition is shared rather than driven by each tested policy. Its mean advantage grows under the specified obstruction. This pattern could reflect the age of the trail signal or a broader preference for exploration during disturbance. A discriminating field design would manipulate trail persistence and route yield independently, hold encounter opportunities constant, and observe individual switching alongside service at the colony level. Crossing worker removal with independently varied contact information would test whether the same reliability response generalizes across the two tasks.
+
+## Two questions for independent validation
+
+Does calibrating contact marks improve reserve activation across encounter rates and worker removals? Can fresh inspections reduce the cost of following persistent trails when a route deteriorates? Each question has its own observation process, score, recovery endpoint and independent generator. The original control provides a separate point of reference.

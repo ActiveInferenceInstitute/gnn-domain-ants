@@ -1,0 +1,15 @@
+{
+  "development": {
+    "sparse": 0.4,
+    "weak_noisy": 0.57
+  },
+  "mechanism": {
+    "sparse": 0.28,
+    "weak_noisy": 0.51
+  },
+  "stress": {
+    "removal": 3,
+    "sparse": 0.15,
+    "weak_noisy": 0.5
+  }
+}

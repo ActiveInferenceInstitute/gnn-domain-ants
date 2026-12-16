@@ -1,0 +1,13 @@
+{
+  "id": "07",
+  "repository": "gnn-domain-ants",
+  "historical": "gnn-ant-labor",
+  "branch": "codex/07-ant-labor",
+  "case": "07-ant-labor",
+  "baseline": "ebf55614b0567b1bb75e90ef9506c517f628e1a1",
+  "studies": [
+    "primary",
+    "second"
+  ],
+  "capabilities": []
+}

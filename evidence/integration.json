@@ -1,0 +1,669 @@
+{
+  "bridge": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+  "files": {
+    "models/acquisition.gnn.md": {
+      "graph": {
+        "annotations": {
+          "read": "Action",
+          "sensor": "LikelihoodMapping",
+          "signal": "Observation",
+          "state": "HiddenState",
+          "transition": "TransitionMatrix"
+        },
+        "axes": {
+          "belief": [
+            2
+          ],
+          "fee": [
+            2
+          ],
+          "read": [
+            2
+          ],
+          "risk": [
+            1
+          ],
+          "sensor": [
+            2,
+            2,
+            2
+          ],
+          "signal": [
+            2
+          ],
+          "state": [
+            2
+          ],
+          "transition": [
+            2,
+            2
+          ]
+        },
+        "edges": [
+          [
+            [
+              "state"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "read"
+            ],
+            "DIRECTED",
+            [
+              "sensor"
+            ]
+          ],
+          [
+            [
+              "sensor"
+            ],
+            "DIRECTED",
+            [
+              "signal"
+            ]
+          ],
+          [
+            [
+              "signal"
+            ],
+            "DIRECTED",
+            [
+              "belief"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "transition"
+            ]
+          ],
+          [
+            [
+              "transition"
+            ],
+            "DIRECTED",
+            [
+              "state"
+            ]
+          ],
+          [
+            [
+              "fee"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "belief"
+            ],
+            "DIRECTED",
+            [
+              "risk"
+            ]
+          ],
+          [
+            [
+              "risk"
+            ],
+            "DIRECTED",
+            [
+              "read"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "07-ant-labor optional sensing",
+        "parameters": {
+          "early_cost": 0.05,
+          "late_cost": 0.05,
+          "outcomes": 2,
+          "prior_yes": 0.4
+        }
+      },
+      "identifiers": {
+        "read": "term-action",
+        "sensor": "term-likelihood",
+        "signal": "term-observation",
+        "state": "term-hidden-state",
+        "transition": "term-transition"
+      },
+      "local_roles": [
+        "belief",
+        "fee",
+        "risk"
+      ],
+      "original_labels": {},
+      "sha256": "c18bc32104990a013a8d7adcd57b67344465fec2511d2cb3c07c190f29e84ed9"
+    },
+    "models/reference.gnn.md": {
+      "graph": {
+        "annotations": {
+          "A": "LikelihoodMapping",
+          "B": "TransitionMatrix",
+          "C": "Preference",
+          "D": "Prior",
+          "o": "Observation",
+          "s": "HiddenState",
+          "t": "Time",
+          "u": "Action"
+        },
+        "axes": {
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            2,
+            2,
+            1
+          ],
+          "C": [
+            2
+          ],
+          "D": [
+            2
+          ],
+          "o": [
+            2
+          ],
+          "s": [
+            2
+          ],
+          "t": [
+            1
+          ],
+          "u": [
+            1
+          ]
+        },
+        "edges": [
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "s"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "UNDIRECTED",
+            [
+              "A"
+            ]
+          ],
+          [
+            [
+              "A"
+            ],
+            "UNDIRECTED",
+            [
+              "o"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "UNDIRECTED",
+            [
+              "B"
+            ]
+          ],
+          [
+            [
+              "u"
+            ],
+            "DIRECTED",
+            [
+              "B"
+            ]
+          ]
+        ],
+        "horizon": 2,
+        "name": "Reserve activation / two-step observation control",
+        "parameters": {
+          "emission_no": 0.22,
+          "emission_yes": 0.78,
+          "enter_yes": 0.18,
+          "prior_yes": 0.4,
+          "stay_yes": 0.87
+        }
+      },
+      "identifiers": {
+        "A": "term-likelihood",
+        "B": "term-transition",
+        "C": "term-preference",
+        "D": "term-prior",
+        "o": "term-observation",
+        "s": "term-hidden-state",
+        "t": "term-time",
+        "u": "term-action"
+      },
+      "local_roles": [],
+      "original_labels": {
+        "A": "LikelihoodMatrix",
+        "B": "TransitionMatrix",
+        "C": "LogPreferenceVector",
+        "D": "PriorOverHiddenStates",
+        "o": "Observation",
+        "s": "HiddenState",
+        "t": "Time",
+        "u": "Action"
+      },
+      "sha256": "50fe7be39f66797b1feb0c5efd0c9de06506f53e77a3f7e0318aa09fe712c910"
+    },
+    "models/reserve-labor.gnn.md": {
+      "graph": {
+        "annotations": {
+          "D": "Prior",
+          "a": "Action",
+          "e": "Observation",
+          "s": "HiddenState"
+        },
+        "axes": {
+          "D": [
+            2
+          ],
+          "a": [
+            4
+          ],
+          "e": [
+            2
+          ],
+          "i": [
+            3
+          ],
+          "q": [
+            2
+          ],
+          "s": [
+            2
+          ],
+          "z": [
+            3
+          ]
+        },
+        "edges": [
+          [
+            [
+              "D"
+            ],
+            "DIRECTED",
+            [
+              "s"
+            ]
+          ],
+          [
+            [
+              "s"
+            ],
+            "DIRECTED",
+            [
+              "e"
+            ]
+          ],
+          [
+            [
+              "q"
+            ],
+            "DIRECTED",
+            [
+              "e"
+            ]
+          ],
+          [
+            [
+              "z"
+            ],
+            "DIRECTED",
+            [
+              "e"
+            ]
+          ],
+          [
+            [
+              "e"
+            ],
+            "DIRECTED",
+            [
+              "a"
+            ]
+          ],
+          [
+            [
+              "a"
+            ],
+            "DIRECTED",
+            [
+              "z"
+            ]
+          ],
+          [
+            [
+              "a"
+            ],
+            "DIRECTED",
+            [
+              "q"
+            ]
+          ],
+          [
+            [
+              "i"
+            ],
+            "DIRECTED",
+            [
+              "z"
+            ]
+          ]
+        ],
+        "horizon": 120,
+        "name": "Reserve labor after worker removal",
+        "parameters": {
+          "D": [
+            0.8,
+            0.2
+          ],
+          "q": [
+            0,
+            0
+          ]
+        }
+      },
+      "identifiers": {
+        "D": "term-prior",
+        "a": "term-action",
+        "e": "term-observation",
+        "s": "term-hidden-state"
+      },
+      "local_roles": [
+        "i",
+        "q",
+        "z"
+      ],
+      "original_labels": {},
+      "sha256": "c1dc01b0d9c97abb4674182c5c4f889578156c75909c93b88cb62de3ee7190ae"
+    },
+    "models/v2.gnn.md": {
+      "graph": {
+        "annotations": {
+          "cue": "Observation",
+          "demand": "HiddenState",
+          "mark": "Observation",
+          "movement": "Action"
+        },
+        "axes": {
+          "cost": [
+            1
+          ],
+          "cue": [
+            2
+          ],
+          "demand": [
+            2,
+            2
+          ],
+          "lineage": [
+            2,
+            2
+          ],
+          "mark": [
+            2,
+            2
+          ],
+          "movement": [
+            8
+          ],
+          "queue": [
+            2
+          ],
+          "skill": [
+            8,
+            2
+          ],
+          "stateBelief": [
+            2,
+            2
+          ],
+          "worker": [
+            8
+          ]
+        },
+        "edges": [
+          [
+            [
+              "demand"
+            ],
+            "DIRECTED",
+            [
+              "demand"
+            ]
+          ],
+          [
+            [
+              "demand"
+            ],
+            "DIRECTED",
+            [
+              "queue"
+            ]
+          ],
+          [
+            [
+              "demand"
+            ],
+            "DIRECTED",
+            [
+              "mark"
+            ]
+          ],
+          [
+            [
+              "lineage"
+            ],
+            "DIRECTED",
+            [
+              "mark"
+            ]
+          ],
+          [
+            [
+              "queue"
+            ],
+            "DIRECTED",
+            [
+              "cue"
+            ]
+          ],
+          [
+            [
+              "mark"
+            ],
+            "DIRECTED",
+            [
+              "stateBelief"
+            ]
+          ],
+          [
+            [
+              "stateBelief"
+            ],
+            "DIRECTED",
+            [
+              "movement"
+            ]
+          ],
+          [
+            [
+              "cue"
+            ],
+            "DIRECTED",
+            [
+              "movement"
+            ]
+          ],
+          [
+            [
+              "skill"
+            ],
+            "DIRECTED",
+            [
+              "movement"
+            ]
+          ],
+          [
+            [
+              "worker"
+            ],
+            "DIRECTED",
+            [
+              "movement"
+            ]
+          ],
+          [
+            [
+              "movement"
+            ],
+            "DIRECTED",
+            [
+              "worker"
+            ]
+          ],
+          [
+            [
+              "worker"
+            ],
+            "DIRECTED",
+            [
+              "queue"
+            ]
+          ],
+          [
+            [
+              "queue"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ],
+          [
+            [
+              "movement"
+            ],
+            "DIRECTED",
+            [
+              "cost"
+            ]
+          ]
+        ],
+        "horizon": 28,
+        "name": "Reserve movement with stochastic task arrivals",
+        "parameters": {
+          "active_cost": 0.22,
+          "checkpoint": 7,
+          "high_arrival": 0.69,
+          "horizon": 28,
+          "low_arrival": 0.18,
+          "mark_accuracy": 0.8,
+          "moving_cost": 0.65
+        }
+      },
+      "identifiers": {
+        "cue": "term-observation",
+        "demand": "term-hidden-state",
+        "mark": "term-observation",
+        "movement": "term-action"
+      },
+      "local_roles": [
+        "cost",
+        "lineage",
+        "queue",
+        "skill",
+        "stateBelief",
+        "worker"
+      ],
+      "original_labels": {},
+      "sha256": "1f20a9a25ddcfa2ae912d45413b3f3ddd33ccbb45604b0ebae89da6fba7b63c8"
+    }
+  },
+  "finite_law": {
+    "comparison": "strict improvement greater than 1e-14 nats",
+    "first": {
+      "information_nats": 0.1599540402275,
+      "posterior": [
+        [
+          0.7027027027027027,
+          0.29729729729729726
+        ],
+        [
+          0.15827338129496404,
+          0.8417266187050361
+        ]
+      ],
+      "predictive": [
+        0.44400000000000006,
+        0.5559999999999999
+      ]
+    },
+    "last": {
+      "information_nats": 0.1599540402275,
+      "posterior": [
+        [
+          0.7027027027027027,
+          0.29729729729729726
+        ],
+        [
+          0.15827338129496404,
+          0.8417266187050361
+        ]
+      ],
+      "predictive": [
+        0.44400000000000006,
+        0.5559999999999999
+      ]
+    },
+    "last_posterior": 0.3587907716785999,
+    "reachable_checks": 18,
+    "scales": 6,
+    "transition_next_previous_action": [
+      [
+        [
+          0.87
+        ],
+        [
+          0.18
+        ]
+      ],
+      [
+        [
+          0.13
+        ],
+        [
+          0.8200000000000001
+        ]
+      ]
+    ],
+    "zero_mass_policy": "no contribution"
+  },
+  "upstream": {
+    "Active_Inference_Ontology": "2e87cb3659eab765386222c33b5b7d880ca36583",
+    "Generalized_Notation_Notation": "4c249ce89d8375ee3f67afbdad30bfee704cec63",
+    "fep_formal": "a1088835807114d014fa5dc8752d8747805d4485"
+  }
+}

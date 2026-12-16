@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "trail_following",
+    "inspection_blend"
+  ],
+  "design": "2427ef958f2a9d78137e31e14dced1df30435cbd9f620ef31882d847a64336ce",
+  "inference": "mean, paired Monte Carlo SE, symmetric beta shapes 0.5 and 1",
+  "metric": "resource units foregone per tick",
+  "n": 512,
+  "orientation": "min",
+  "phases": [
+    "mechanism",
+    "stress"
+  ],
+  "plan": "31108aa0acab246f278f91a204c7a8cf0c6ee51b4e080c8e51d84db77937d175",
+  "preregistration": "db988196d0d36e6bd58d8abe5d8d3f25815a35ffea0818c0df4804f3b7a220d7",
+  "primary_contrast": "paired signed gain within mechanism, stress and stress minus mechanism",
+  "recovery": "Mean opportunity loss in the first six ticks following the obstruction.",
+  "runner": "ded1b2181f692710e9060d90255d7c506b370e58e3de58149828fdc8a75841a4",
+  "schema": "gnn-independent/v1",
+  "statistics": "d652250bafde0332a35accb65c713adb60a5433232c79d79274dac5a4405e2b8",
+  "study": "07.second",
+  "validator": "80559c06c6c6e5fa9ef3874bfe9e7efd1f18b5934d03248b559f99a02bff80fb"
+}

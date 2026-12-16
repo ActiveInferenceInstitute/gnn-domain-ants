@@ -1,0 +1,36 @@
+[
+  {
+    "axes": {
+      "D": [
+        2
+      ],
+      "a": [
+        4
+      ],
+      "e": [
+        2
+      ],
+      "i": [
+        3
+      ],
+      "q": [
+        2
+      ],
+      "s": [
+        2
+      ],
+      "z": [
+        3
+      ]
+    },
+    "edge_count": 8,
+    "file": "models/reserve-labor.gnn.md",
+    "model": "Reserve labor after worker removal",
+    "parameter_names": [
+      "D",
+      "q"
+    ],
+    "reader_commit": "574a43ed25670d52e1e6c0a8418ab25cb2f47041",
+    "source_sha256": "c1dc01b0d9c97abb4674182c5c4f889578156c75909c93b88cb62de3ee7190ae"
+  }
+]

@@ -1,0 +1,194 @@
+{
+  "gnn_sha256": "1f20a9a25ddcfa2ae912d45413b3f3ddd33ccbb45604b0ebae89da6fba7b63c8",
+  "implementation_sha256": "3034acc8f8546be51ff73e0369052438e81a460877d2df1c1037e0fd6a202a62",
+  "ledger": {
+    "evaluator.jsonl": "71f7a8d2dbb27faad1881a7345bddda0de8857f534b5f24cf8e5ab55355d5da4",
+    "trials.jsonl": "6a87c6387689213bc9f0ee6d76c54b0fe2b967cf5e6c093019cd00680f73e662"
+  },
+  "methods_sha256": "3ca5eb6e0f59171b6af1d0db55f63d819c1689c46868f277aa4855a4271eaa03",
+  "microcase": {
+    "copied_high": 0.8,
+    "queue_after_service": 2
+  },
+  "phases": {
+    "development": {
+      "contrast": {
+        "adverse": 29,
+        "favorable": 31,
+        "max": 20.71,
+        "mean": -0.4503125,
+        "min": -32.11,
+        "se": 1.0954462237,
+        "ties": 4
+      },
+      "n": 64,
+      "recovery": {
+        "frequency": {
+          "max": 0.29622631643,
+          "mean": 0.23627272801,
+          "min": 0.18562106521,
+          "se": 0.0031851473296
+        },
+        "lineage": {
+          "max": 0.24582082303,
+          "mean": 0.11717052663,
+          "min": 0.044524320666,
+          "se": 0.0048197707765
+        },
+        "lineage_sham": {
+          "max": 0.24582082303,
+          "mean": 0.11717052663,
+          "min": 0.044524320666,
+          "se": 0.0048197707765
+        },
+        "packets": {
+          "max": 0.31149945132,
+          "mean": 0.14289148013,
+          "min": 0.057453984315,
+          "se": 0.0062664136132
+        },
+        "shuffled": {
+          "max": 0.44328477232,
+          "mean": 0.26586811746,
+          "min": 0.097229334102,
+          "se": 0.0088789135236
+        }
+      },
+      "scores": {
+        "frequency": {
+          "max": 169.8,
+          "mean": 82.06390625,
+          "min": 36.42,
+          "se": 3.263049288
+        },
+        "lineage": {
+          "max": 162.73,
+          "mean": 71.8540625,
+          "min": 30.9,
+          "se": 3.0276594446
+        },
+        "lineage_sham": {
+          "max": 92.29,
+          "mean": 59.3440625,
+          "min": 26.69,
+          "se": 1.8725744062
+        },
+        "packets": {
+          "max": 152.84,
+          "mean": 72.304375,
+          "min": 32.78,
+          "se": 3.0265827625
+        },
+        "shuffled": {
+          "max": 165.81,
+          "mean": 77.5484375,
+          "min": 32.29,
+          "se": 2.9092499512
+        }
+      }
+    },
+    "heldout": {
+      "contrast": {
+        "adverse": 54,
+        "favorable": 65,
+        "max": 58.49,
+        "mean": -1.441953125,
+        "min": -125.95,
+        "se": 1.7270105148,
+        "ties": 9
+      },
+      "n": 128,
+      "recovery": {
+        "frequency": {
+          "max": 0.33885290475,
+          "mean": 0.26329886417,
+          "min": 0.19018911282,
+          "se": 0.0027733255846
+        },
+        "lineage": {
+          "max": 0.31923610135,
+          "mean": 0.14711997849,
+          "min": 0.032514576405,
+          "se": 0.0041054268355
+        },
+        "lineage_sham": {
+          "max": 0.31923610135,
+          "mean": 0.14711997849,
+          "min": 0.032514576405,
+          "se": 0.0041054268355
+        },
+        "packets": {
+          "max": 0.46664613869,
+          "mean": 0.19582532531,
+          "min": 0.073856001675,
+          "se": 0.0055236727124
+        },
+        "shuffled": {
+          "max": 0.50287854793,
+          "mean": 0.29021119241,
+          "min": 0.085181508289,
+          "se": 0.0071789881748
+        }
+      },
+      "scores": {
+        "frequency": {
+          "max": 377.07,
+          "mean": 125.16195312,
+          "min": 47.58,
+          "se": 5.1769468504
+        },
+        "lineage": {
+          "max": 380.07,
+          "mean": 111.97929688,
+          "min": 35.19,
+          "se": 5.3249364705
+        },
+        "lineage_sham": {
+          "max": 180.25,
+          "mean": 78.20203125,
+          "min": 33.11,
+          "se": 2.179434852
+        },
+        "packets": {
+          "max": 381.07,
+          "mean": 113.42125,
+          "min": 36.41,
+          "se": 5.5750812355
+        },
+        "shuffled": {
+          "max": 377.07,
+          "mean": 117.12898438,
+          "min": 38.51,
+          "se": 5.3244918278
+        }
+      }
+    }
+  },
+  "schema": "gnn-generative/2",
+  "spec": {
+    "baseline": "packets",
+    "development": "moderate_duplication",
+    "direction": "min",
+    "finding": "Paired queue and movement cost with identical contacts and common removal",
+    "heldout": "persistent_task_bursts",
+    "limitation": "Synthetic task demands and sensor lineage have not been calibrated to individual ants.",
+    "parameters": {
+      "active_cost": 0.22,
+      "checkpoint": 7,
+      "high_arrival": 0.69,
+      "horizon": 28,
+      "low_arrival": 0.18,
+      "mark_accuracy": 0.8,
+      "moving_cost": 0.65
+    },
+    "proposal": "lineage",
+    "question": "Does tracing the source of task marks improve reallocation after removing active workers?",
+    "roles": {
+      "cue": "Observation",
+      "demand": "HiddenState",
+      "mark": "Observation",
+      "movement": "Action"
+    },
+    "unit": "simulation credits per colony"
+  }
+}

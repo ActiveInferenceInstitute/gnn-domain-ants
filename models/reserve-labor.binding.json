@@ -1,0 +1,78 @@
+{
+  "runtime": {
+    "axes": {
+      "arm": [
+        "active",
+        "inactive",
+        "sham"
+      ],
+      "decisions": [
+        "wait",
+        "inspect",
+        "switch",
+        "persist"
+      ],
+      "demand": [
+        "normal",
+        "high"
+      ],
+      "effort": [
+        false,
+        true
+      ],
+      "policies": [
+        "threshold",
+        "age",
+        "inferred"
+      ],
+      "queue_cue": [
+        null,
+        0,
+        1,
+        2,
+        3
+      ],
+      "task": [
+        "brood",
+        "food"
+      ],
+      "zone": [
+        "brood",
+        "food",
+        "nest"
+      ]
+    },
+    "clock": "synchronous discrete ticks, 40 baseline plus 80 follow-up",
+    "cue_likelihood_ratios": [
+      1.0,
+      0.25,
+      2.0,
+      4.0,
+      8.0
+    ],
+    "encounter_likelihood_ratios": [
+      1.5,
+      0.6666666666666666
+    ],
+    "posterior_thresholds": [
+      0.3,
+      0.65
+    ],
+    "prior": [
+      0.8,
+      0.2
+    ],
+    "view": [
+      "zone",
+      "cue_task",
+      "queue_cue",
+      "encounters",
+      "idle_ticks",
+      "inspected",
+      "travel_remaining",
+      "preferred_task",
+      "age_trigger"
+    ]
+  },
+  "source_sha256": "c1dc01b0d9c97abb4674182c5c4f889578156c75909c93b88cb62de3ee7190ae"
+}

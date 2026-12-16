@@ -1,0 +1,14 @@
+{
+  "id": "07",
+  "series": "Collective behavior",
+  "motif": "Twenty-four workers across three task zones",
+  "color": "#21663C",
+  "light": "#B4E771",
+  "interpretation": [
+    "Backlog adds the closing queue over time. A task that waits through several ticks contributes at every tick.",
+    "A surviving inactive worker must complete a task to count as activated. The removed workers cannot enter this measure.",
+    "Early throughput exposes temporary disruption even when the final totals agree. The time window starts at removal.",
+    "Sham treatment leaves the workforce intact. Switching here gives a baseline for interpreting the response to a removal."
+  ],
+  "paper_title": "Contact reliability and adaptive allocation in simulated ant colonies"
+}

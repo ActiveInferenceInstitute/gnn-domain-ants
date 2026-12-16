@@ -1,0 +1,1832 @@
+{
+  "base_fixture": {
+    "arrival_base": [
+      5,
+      5
+    ],
+    "arrival_probability": [
+      0.55,
+      0.55
+    ],
+    "arrival_trials": 2,
+    "baseline_ticks": 40,
+    "cue_cap": 3,
+    "cue_missing_probability": 0.15,
+    "duplicate_probability": 0.55,
+    "earliest_age_ticks": 45,
+    "encounter_rate": 0.65,
+    "followup_ticks": 80,
+    "inactivity_window_ticks": 8,
+    "initial_workers_by_zone": [
+      8,
+      8,
+      8
+    ],
+    "recovery_fraction": 0.9,
+    "recovery_window_ticks": 5,
+    "removal_count": 4,
+    "schema": "gnn-ant-labor/experiment-v1",
+    "switch_latency_ticks": 2,
+    "threshold_cue": 3,
+    "workers": 24
+  },
+  "finding": "The cue-responsive policies differed in active-removal backlog in 7 of 12 feasible pairs.",
+  "limitation": "The comparison uses four seeds and three regimes of the same authored colony.",
+  "panel": {
+    "caption": "Each bar counts matched series with unequal total backlog after removing active workers.",
+    "labels": [
+      "Fixture",
+      "Rare cues",
+      "High demand"
+    ],
+    "title": "Active-removal backlog differences",
+    "unit": "pairs with different backlog",
+    "values": [
+      2,
+      2,
+      3
+    ]
+  },
+  "question": "Does the active-removal backlog tie persist across seeds and cue or demand perturbations?",
+  "regimes": [
+    {
+      "active_backlog_ties": 2,
+      "active_feasible_pairs": 4,
+      "active_pairs_with_different_backlog": 2,
+      "cases": [
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 3,
+                "arm": "active",
+                "arrivals": 965,
+                "backlog_task_ticks": 27,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": 7,
+                "first_ten_tasks": 123,
+                "inspections": 36,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 3,
+                "tasks": 965
+              },
+              "inferred_minus_threshold_task_ticks": -35,
+              "inferred_removed": [
+                9,
+                6,
+                10,
+                1
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 965,
+                "backlog_task_ticks": 62,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": 13,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 965
+              },
+              "threshold_removed": [
+                9,
+                6,
+                10,
+                1
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 965
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                20,
+                16,
+                17,
+                21
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 965
+              },
+              "threshold_removed": [
+                20,
+                16,
+                17,
+                21
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 965
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 965
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 0
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 978,
+                "backlog_task_ticks": 78,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": 20,
+                "first_ten_tasks": 119,
+                "inspections": 45,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 978
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                9,
+                2,
+                7,
+                10
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 978,
+                "backlog_task_ticks": 78,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": 20,
+                "first_ten_tasks": 119,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 978
+              },
+              "threshold_removed": [
+                9,
+                2,
+                7,
+                10
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 978
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                18,
+                22,
+                23,
+                17
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 978
+              },
+              "threshold_removed": [
+                18,
+                22,
+                23,
+                17
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 978
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 978
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 1
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 989,
+                "backlog_task_ticks": 53,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": 11,
+                "first_ten_tasks": 120,
+                "inspections": 37,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 989
+              },
+              "inferred_minus_threshold_task_ticks": 1,
+              "inferred_removed": [
+                3,
+                15,
+                14,
+                1
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 989,
+                "backlog_task_ticks": 52,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": 11,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 989
+              },
+              "threshold_removed": [
+                3,
+                15,
+                14,
+                1
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 989
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                20,
+                16,
+                21,
+                19
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 989
+              },
+              "threshold_removed": [
+                20,
+                16,
+                21,
+                19
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 989
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 989
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 2
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 973,
+                "backlog_task_ticks": 21,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": 4,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 973
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                13,
+                9,
+                12,
+                10
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 973,
+                "backlog_task_ticks": 21,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": 4,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 973
+              },
+              "threshold_removed": [
+                13,
+                9,
+                12,
+                10
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 973
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                16,
+                22,
+                20,
+                23
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 973
+              },
+              "threshold_removed": [
+                16,
+                22,
+                20,
+                23
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 973
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 973
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 17
+        }
+      ],
+      "fixture_overrides": {},
+      "label": "Fixture",
+      "unavailable_arm_pairs": 0
+    },
+    {
+      "active_backlog_ties": 2,
+      "active_feasible_pairs": 4,
+      "active_pairs_with_different_backlog": 2,
+      "cases": [
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 3,
+                "arm": "active",
+                "arrivals": 965,
+                "backlog_task_ticks": 47,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": 9,
+                "first_ten_tasks": 123,
+                "inspections": 28,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 3,
+                "tasks": 965
+              },
+              "inferred_minus_threshold_task_ticks": -23,
+              "inferred_removed": [
+                9,
+                6,
+                10,
+                1
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 7,
+                "arm": "active",
+                "arrivals": 965,
+                "backlog_task_ticks": 70,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": 13,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 7,
+                "tasks": 965
+              },
+              "threshold_removed": [
+                9,
+                6,
+                10,
+                1
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 965
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                20,
+                16,
+                17,
+                21
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 965
+              },
+              "threshold_removed": [
+                20,
+                16,
+                17,
+                21
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 965
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 965,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 480,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 124,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 965
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 0
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 978,
+                "backlog_task_ticks": 110,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": 21,
+                "first_ten_tasks": 119,
+                "inspections": 31,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 978
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                9,
+                2,
+                7,
+                10
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 8,
+                "arm": "active",
+                "arrivals": 978,
+                "backlog_task_ticks": 110,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": 21,
+                "first_ten_tasks": 119,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 8,
+                "tasks": 978
+              },
+              "threshold_removed": [
+                9,
+                2,
+                7,
+                10
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 978
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                18,
+                22,
+                23,
+                17
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 978
+              },
+              "threshold_removed": [
+                18,
+                22,
+                23,
+                17
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 978
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 978,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 486,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 978
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 1
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 4,
+                "arm": "active",
+                "arrivals": 989,
+                "backlog_task_ticks": 42,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": 11,
+                "first_ten_tasks": 120,
+                "inspections": 29,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 4,
+                "tasks": 989
+              },
+              "inferred_minus_threshold_task_ticks": -10,
+              "inferred_removed": [
+                3,
+                15,
+                14,
+                1
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 6,
+                "arm": "active",
+                "arrivals": 989,
+                "backlog_task_ticks": 52,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": 11,
+                "first_ten_tasks": 120,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 6,
+                "tasks": 989
+              },
+              "threshold_removed": [
+                3,
+                15,
+                14,
+                1
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 989
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                20,
+                16,
+                21,
+                19
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 989
+              },
+              "threshold_removed": [
+                20,
+                16,
+                21,
+                19
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 989
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 989,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 487,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 123,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 989
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 2
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 7,
+                "arm": "active",
+                "arrivals": 973,
+                "backlog_task_ticks": 38,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": 4,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 7,
+                "tasks": 973
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                13,
+                9,
+                12,
+                10
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 7,
+                "arm": "active",
+                "arrivals": 973,
+                "backlog_task_ticks": 38,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": 4,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 20,
+                "switches": 7,
+                "tasks": 973
+              },
+              "threshold_removed": [
+                13,
+                9,
+                12,
+                10
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 973
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                16,
+                22,
+                20,
+                23
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "inactive",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 4,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 973
+              },
+              "threshold_removed": [
+                16,
+                22,
+                20,
+                23
+              ]
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 973
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 973,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 500,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 125,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 8,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 973
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 17
+        }
+      ],
+      "fixture_overrides": {
+        "cue_missing_probability": 0.6
+      },
+      "label": "Rare cues",
+      "unavailable_arm_pairs": 0
+    },
+    {
+      "active_backlog_ties": 1,
+      "active_feasible_pairs": 4,
+      "active_pairs_with_different_backlog": 3,
+      "cases": [
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1445,
+                "backlog_task_ticks": 491,
+                "baseline_tasks": 720,
+                "final_backlog": 10,
+                "first_activation_tick": null,
+                "first_ten_tasks": 181,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1435
+              },
+              "inferred_minus_threshold_task_ticks": -3729,
+              "inferred_removed": [
+                20,
+                16,
+                9,
+                6
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1445,
+                "backlog_task_ticks": 4220,
+                "baseline_tasks": 708,
+                "final_backlog": 88,
+                "first_activation_tick": null,
+                "first_ten_tasks": 173,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1369
+              },
+              "threshold_removed": [
+                20,
+                16,
+                9,
+                6
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "arm": "inactive",
+                "baseline_tasks": 720,
+                "eligible_workers": 0,
+                "policy": "inferred",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "inferred_minus_threshold_task_ticks": null,
+              "inferred_removed": null,
+              "public_ticks_equal": null,
+              "threshold": {
+                "arm": "inactive",
+                "baseline_tasks": 708,
+                "eligible_workers": 0,
+                "policy": "threshold",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "threshold_removed": null
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1445,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 720,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 184,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1445
+              },
+              "inferred_minus_threshold_task_ticks": -980,
+              "inferred_removed": [],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1445,
+                "backlog_task_ticks": 980,
+                "baseline_tasks": 708,
+                "final_backlog": 8,
+                "first_activation_tick": null,
+                "first_ten_tasks": 183,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1449
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 0
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1458,
+                "backlog_task_ticks": 4075,
+                "baseline_tasks": 721,
+                "final_backlog": 99,
+                "first_activation_tick": null,
+                "first_ten_tasks": 169,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1364
+              },
+              "inferred_minus_threshold_task_ticks": -6040,
+              "inferred_removed": [
+                18,
+                9,
+                2,
+                22
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1458,
+                "backlog_task_ticks": 10115,
+                "baseline_tasks": 686,
+                "final_backlog": 214,
+                "first_activation_tick": null,
+                "first_ten_tasks": 159,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1284
+              },
+              "threshold_removed": [
+                18,
+                9,
+                2,
+                22
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "arm": "inactive",
+                "baseline_tasks": 721,
+                "eligible_workers": 0,
+                "policy": "inferred",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "inferred_minus_threshold_task_ticks": null,
+              "inferred_removed": null,
+              "public_ticks_equal": null,
+              "threshold": {
+                "arm": "inactive",
+                "baseline_tasks": 686,
+                "eligible_workers": 0,
+                "policy": "threshold",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "threshold_removed": null
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1458,
+                "backlog_task_ticks": 835,
+                "baseline_tasks": 721,
+                "final_backlog": 19,
+                "first_activation_tick": null,
+                "first_ten_tasks": 179,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1444
+              },
+              "inferred_minus_threshold_task_ticks": -6040,
+              "inferred_removed": [],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1458,
+                "backlog_task_ticks": 6875,
+                "baseline_tasks": 686,
+                "final_backlog": 134,
+                "first_activation_tick": null,
+                "first_ten_tasks": 169,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1364
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 1
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1469,
+                "backlog_task_ticks": 7876,
+                "baseline_tasks": 713,
+                "final_backlog": 183,
+                "first_activation_tick": null,
+                "first_ten_tasks": 162,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1300
+              },
+              "inferred_minus_threshold_task_ticks": -2800,
+              "inferred_removed": [
+                3,
+                20,
+                16,
+                15
+              ],
+              "public_ticks_equal": true,
+              "threshold": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1469,
+                "backlog_task_ticks": 10676,
+                "baseline_tasks": 678,
+                "final_backlog": 218,
+                "first_activation_tick": null,
+                "first_ten_tasks": 162,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1300
+              },
+              "threshold_removed": [
+                3,
+                20,
+                16,
+                15
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "arm": "inactive",
+                "baseline_tasks": 713,
+                "eligible_workers": 0,
+                "policy": "inferred",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "inferred_minus_threshold_task_ticks": null,
+              "inferred_removed": null,
+              "public_ticks_equal": null,
+              "threshold": {
+                "arm": "inactive",
+                "baseline_tasks": 678,
+                "eligible_workers": 0,
+                "policy": "threshold",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "threshold_removed": null
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1469,
+                "backlog_task_ticks": 1396,
+                "baseline_tasks": 713,
+                "final_backlog": 23,
+                "first_activation_tick": null,
+                "first_ten_tasks": 182,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1460
+              },
+              "inferred_minus_threshold_task_ticks": -6040,
+              "inferred_removed": [],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1469,
+                "backlog_task_ticks": 7436,
+                "baseline_tasks": 678,
+                "final_backlog": 138,
+                "first_activation_tick": null,
+                "first_ten_tasks": 172,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1380
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 2
+        },
+        {
+          "arms": [
+            {
+              "arm": "active",
+              "inferred": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1453,
+                "backlog_task_ticks": 451,
+                "baseline_tasks": 740,
+                "final_backlog": 8,
+                "first_activation_tick": null,
+                "first_ten_tasks": 182,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1445
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [
+                16,
+                13,
+                9,
+                22
+              ],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 0,
+                "arm": "active",
+                "arrivals": 1453,
+                "backlog_task_ticks": 451,
+                "baseline_tasks": 740,
+                "final_backlog": 8,
+                "first_activation_tick": null,
+                "first_ten_tasks": 182,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 20,
+                "switches": 0,
+                "tasks": 1445
+              },
+              "threshold_removed": [
+                16,
+                13,
+                9,
+                22
+              ]
+            },
+            {
+              "arm": "inactive",
+              "inferred": {
+                "arm": "inactive",
+                "baseline_tasks": 740,
+                "eligible_workers": 0,
+                "policy": "inferred",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "inferred_minus_threshold_task_ticks": null,
+              "inferred_removed": null,
+              "public_ticks_equal": null,
+              "threshold": {
+                "arm": "inactive",
+                "baseline_tasks": 740,
+                "eligible_workers": 0,
+                "policy": "threshold",
+                "reason": "insufficient_eligible_workers",
+                "required_workers": 4,
+                "status": "unavailable"
+              },
+              "threshold_removed": null
+            },
+            {
+              "arm": "sham",
+              "inferred": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1453,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 740,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 185,
+                "inspections": 0,
+                "policy": "inferred",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1453
+              },
+              "inferred_minus_threshold_task_ticks": 0,
+              "inferred_removed": [],
+              "public_ticks_equal": false,
+              "threshold": {
+                "activated": 0,
+                "arm": "sham",
+                "arrivals": 1453,
+                "backlog_task_ticks": 0,
+                "baseline_tasks": 740,
+                "final_backlog": 0,
+                "first_activation_tick": null,
+                "first_ten_tasks": 185,
+                "inspections": 0,
+                "policy": "threshold",
+                "recovery_censor_tick": null,
+                "recovery_tick": 5,
+                "reserve_survivors": 0,
+                "survivors": 24,
+                "switches": 0,
+                "tasks": 1453
+              },
+              "threshold_removed": []
+            }
+          ],
+          "seed": 17
+        }
+      ],
+      "fixture_overrides": {
+        "arrival_base": [
+          8,
+          8
+        ]
+      },
+      "label": "High demand",
+      "unavailable_arm_pairs": 4
+    }
+  ],
+  "seeds": [
+    0,
+    1,
+    2,
+    17
+  ]
+}

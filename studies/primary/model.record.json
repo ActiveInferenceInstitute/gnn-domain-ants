@@ -1,0 +1,366 @@
+{
+  "compliance": {
+    "errors": [],
+    "valid": true
+  },
+  "compliant": true,
+  "extraction": {
+    "A_matrix": null,
+    "B_matrix": null,
+    "C_vector": null,
+    "D_vector": null,
+    "E_vector": null,
+    "action_variables": [],
+    "adapter_notes": [],
+    "connections": [
+      [
+        "task_demand",
+        ">",
+        "encounter_marks"
+      ],
+      [
+        "encounter_marks",
+        ">",
+        "reserve_assignment"
+      ],
+      [
+        "reserve_assignment",
+        ">",
+        "outcome"
+      ],
+      [
+        "task_demand",
+        ">",
+        "outcome"
+      ]
+    ],
+    "control_factors": [],
+    "dimension_provenance": {
+      "num_actions": {
+        "source": "default",
+        "value": 3
+      },
+      "num_observations": {
+        "source": "default",
+        "value": 3
+      },
+      "num_states": {
+        "source": "default",
+        "value": 3
+      },
+      "num_timesteps": {
+        "source": "default",
+        "value": null
+      }
+    },
+    "equations": "encounter_marks=observe(task_demand)\nreserve_assignment=decide(encounter_marks)\noutcome=score(task_demand,reserve_assignment)",
+    "extraction_schema_version": "1.0.0",
+    "gnn_section": "ActInfPOMDP",
+    "gnn_version": "2026.12.12",
+    "initial_parameterization": {
+      "checkpoint": 7,
+      "contacts": 12,
+      "dense": 0.82,
+      "deployment_cost": 0.18,
+      "persistence": 0.81,
+      "removal": 2,
+      "sparse": 0.28,
+      "strong": 0.85,
+      "ticks": 24,
+      "weak_clean": 0.73,
+      "weak_noisy": 0.51
+    },
+    "matrices": {},
+    "matrix_provenance": {},
+    "model_annotation": "Does calibrating contact marks improve reserve activation across encounter rates and worker removals? Weight origin marks by channel-specific log likelihood instead of counting them equally. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "model_kind": "discrete",
+    "model_name": "Encounter quality and reserve activation",
+    "model_parameters": {},
+    "num_actions": 3,
+    "num_control_factors": 0,
+    "num_observation_modalities": 1,
+    "num_observations": 3,
+    "num_state_factors": 0,
+    "num_states": 3,
+    "num_timesteps": null,
+    "observation_modalities": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "index": 0,
+        "name": "outcome",
+        "role": "factor",
+        "size": 1,
+        "type": "float"
+      }
+    ],
+    "observation_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "type": "float"
+      }
+    ],
+    "ontology_mapping": {
+      "encounter_marks": "Observation",
+      "outcome": "Outcome",
+      "reserve_assignment": "Action",
+      "task_demand": "HiddenState"
+    },
+    "passive_model": false,
+    "state_factors": [],
+    "state_variables": [
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "task_demand",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "encounter_marks",
+        "type": "float"
+      },
+      {
+        "comment": null,
+        "dimensions": [
+          1
+        ],
+        "name": "reserve_assignment",
+        "type": "float"
+      }
+    ],
+    "time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+  },
+  "extraction_errors": [],
+  "gnn": {
+    "commit": "65363ceda82a1ee5e048e307bef96078de625829",
+    "version": "2026.12.12"
+  },
+  "model": {
+    "annotation": "Does calibrating contact marks improve reserve activation across encounter rates and worker removals? Weight origin marks by channel-specific log likelihood instead of counting them equally. Each node carries one structured episode. The score node is restricted to evaluation.",
+    "connections": [
+      {
+        "sources": [
+          "task_demand"
+        ],
+        "targets": [
+          "encounter_marks"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "encounter_marks"
+        ],
+        "targets": [
+          "reserve_assignment"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "reserve_assignment"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      },
+      {
+        "sources": [
+          "task_demand"
+        ],
+        "targets": [
+          "outcome"
+        ],
+        "type": "directed"
+      }
+    ],
+    "gnn_section": "ActInfPOMDP",
+    "name": "Encounter quality and reserve activation",
+    "ontology": {
+      "encounter_marks": "Observation",
+      "outcome": "Outcome",
+      "reserve_assignment": "Action",
+      "task_demand": "HiddenState"
+    },
+    "parameters": [
+      {
+        "name": "ticks",
+        "section": "InitialParameterization",
+        "value": 24
+      },
+      {
+        "name": "checkpoint",
+        "section": "InitialParameterization",
+        "value": 7
+      },
+      {
+        "name": "persistence",
+        "section": "InitialParameterization",
+        "value": 0.81
+      },
+      {
+        "name": "contacts",
+        "section": "InitialParameterization",
+        "value": 12
+      },
+      {
+        "name": "sparse",
+        "section": "InitialParameterization",
+        "value": 0.28
+      },
+      {
+        "name": "dense",
+        "section": "InitialParameterization",
+        "value": 0.82
+      },
+      {
+        "name": "strong",
+        "section": "InitialParameterization",
+        "value": 0.85
+      },
+      {
+        "name": "weak_clean",
+        "section": "InitialParameterization",
+        "value": 0.73
+      },
+      {
+        "name": "weak_noisy",
+        "section": "InitialParameterization",
+        "value": 0.51
+      },
+      {
+        "name": "removal",
+        "section": "InitialParameterization",
+        "value": 2
+      },
+      {
+        "name": "deployment_cost",
+        "section": "InitialParameterization",
+        "value": 0.18
+      }
+    ],
+    "section_order": [
+      "GNNSection",
+      "GNNVersionAndFlags",
+      "ModelName",
+      "ModelAnnotation",
+      "StateSpaceBlock",
+      "Connections",
+      "InitialParameterization",
+      "Equations",
+      "Time",
+      "ActInfOntologyAnnotation",
+      "Footer"
+    ],
+    "sections": {
+      "Equations": "encounter_marks=observe(task_demand)\nreserve_assignment=decide(encounter_marks)\noutcome=score(task_demand,reserve_assignment)",
+      "Footer": "The episode unfolds inside the declared operators. This graph describes the information available at their boundaries.",
+      "Time": "Dynamic\nDiscreteTime\nModelTimeHorizon=1"
+    },
+    "variables": [
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "task_demand",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "encounter_marks",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "reserve_assignment",
+        "var_type": "hidden_state"
+      },
+      {
+        "data_type": "float",
+        "declaration": "1,type=float",
+        "description": null,
+        "dimensions": [
+          1
+        ],
+        "name": "outcome",
+        "var_type": "observation"
+      }
+    ],
+    "version_flags": "GNN v1"
+  },
+  "model_kinds": [
+    "structural"
+  ],
+  "model_kinds_error": null,
+  "ontology_resolution": {
+    "labels": {
+      "Action": {
+        "identifier": "term-action",
+        "ontology_term": "Action",
+        "status": "resolved"
+      },
+      "HiddenState": {
+        "identifier": "term-hidden-state",
+        "ontology_term": "Hidden State",
+        "status": "resolved"
+      },
+      "Observation": {
+        "identifier": "term-observation",
+        "ontology_term": "Observation",
+        "status": "resolved"
+      },
+      "Outcome": {
+        "identifier": null,
+        "ontology_term": null,
+        "status": "not_declared"
+      }
+    },
+    "pin_commit": "ad808b12d51ec990227d52c528f62db36dfd54bc",
+    "problem": null,
+    "release": "v5",
+    "sha256": "a63f6ab25d8f3ba8fb7922913ad9a39e02949ba09329ff8113381bb35c57a2e0",
+    "verified": true
+  },
+  "parse": {
+    "errors": [],
+    "success": true,
+    "warnings": []
+  },
+  "schema": "gnn-model-record/v1",
+  "source": {
+    "bytes": 1328,
+    "name": "model.gnn.md",
+    "sha256": "sha256:e35daff050ec696de9079be6b450997771dec38d26ff145450f86f35ca9ca8df"
+  },
+  "typecheck": {
+    "errors": [],
+    "valid": true,
+    "warnings": []
+  }
+}

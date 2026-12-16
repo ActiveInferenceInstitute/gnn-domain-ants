@@ -1,0 +1,15 @@
+{
+  "development": {
+    "obstruction": 0.37,
+    "retention": 0.68
+  },
+  "mechanism": {
+    "obstruction": 0.45,
+    "retention": 0.83
+  },
+  "stress": {
+    "duration": 12,
+    "obstruction": 0.54,
+    "retention": 0.93
+  }
+}
