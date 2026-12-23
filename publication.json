@@ -8,13 +8,21 @@
     "scripts/offline.py": "68aff3948ab8d49c6e034e3cbc1170992eb67d67e6d96631601611e8a3cc9ee3",
     "tests/test_publication.py": "7d82e27629e4d541ed62535c32e234f32069093cb429ecd13e6677de7ba193e8"
   },
-  "doi": "10.5281/zenodo.25247915",
+  "concept_doi": "10.5281/zenodo.25247914",
+  "conceptrecid": "25247914",
+  "doi": "10.5281/zenodo.25580919",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-ants/releases/tag/v2026.12.23",
   "heading": "Reliable contacts and fresh inspections improve simulated allocation",
   "previous": "af51dfa6cca8821e091889d382dce1da372a81fc",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Task cost saved",
     "Resource loss avoided"
   ],
   "title": "Contact reliability and adaptive allocation in simulated ant colonies",
-  "version": "2026.12.16"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25580919",
+  "zenodo_record_url": "https://zenodo.org/records/25580919"
 }
