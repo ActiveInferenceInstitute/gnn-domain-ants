@@ -21,7 +21,7 @@ The manuscript figures are generated deterministically offline from the measured
 
 ## Evidence file map
 
-Table [@tbl:evidence-map] maps the reported claims to the local evidence records. All files are tracked in the repository and are regenerated or checked by `sh run.sh evidence`; no external network service is used.
+The file map in [@tbl:evidence-map] connects the reported claims to the local evidence records. All files are tracked in the repository and are regenerated or checked by `sh run.sh evidence`; no external network service is used.
 
 | Evidence file | Role in the manuscript | Main scope |
 |:---|:---|:---|

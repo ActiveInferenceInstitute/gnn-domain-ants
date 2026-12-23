@@ -1,6 +1,6 @@
 # Methods
 
-The study combines earlier single-colony controls, a generative source-tracing study, and two linked paired-world studies with historical, validation and prospective samples. Table [@tbl:design] states the design at a glance, and Figure [@fig:design] shows the information flow for both linked studies. Throughout, the simulated colony is a formal model; observations and policies are synthetic, and no empirical colony trajectories were fitted.
+The study combines earlier single-colony controls, a generative source-tracing study, and two linked paired-world studies with historical, validation and prospective samples. The design dimensions are summarized in [@tbl:design], and the protocol flow for both linked studies is shown in [@fig:design]. Throughout, the simulated colony is a formal model; observations and policies are synthetic, and no empirical colony trajectories were fitted.
 
 ## Design at a glance
 
@@ -99,7 +99,7 @@ where $y_{i,t}$ is the route's expected resource yield and $\rho$ is the persist
 Let $\tau_{i,t}$ be the trail observed before a tick and $y_{i,t}$ the current expected yield of route $i$ under retention $\rho$. After one standardized update in [@eq:trail-update], the excess of trail over current yield satisfies $\tau_{i,t+1}-y_{i,t}=\rho(\tau_{i,t}-y_{i,t})$. An obsolete positive excess shrinks by a factor $\rho$ per update and persists longer when $\rho$ is closer to one.
 :::
 
-Proposition [@prop:trail-retention-excess] is the algebraic identity certified as `retained_trail_excess` in `formal/Paired.lean`. It explains the design prediction: strong trail persistence should lengthen the interval during which a trail points toward the poorer route, and an inspection signal should help most during that interval when the yield difference exceeds the error of an inspection. High inspection error could also cause unnecessary switching before or after the obstruction. The score in [@eq:trail-regret] is expected yield foregone relative to allocating the cohort to the more productive route each tick:
+The identity in [@prop:trail-retention-excess] is certified as `retained_trail_excess` in `formal/Paired.lean`. It explains the design prediction: strong trail persistence should lengthen the interval during which a trail points toward the poorer route, and an inspection signal should help most during that interval when the yield difference exceeds the error of an inspection. High inspection error could also cause unnecessary switching before or after the obstruction. The score in [@eq:trail-regret] is expected yield foregone relative to allocating the cohort to the more productive route each tick:
 
 $$
 r_t=F\max_i y_{it}-\sum_i n_{it}y_{it},
@@ -126,7 +126,7 @@ $$ {#eq:paired-estimand}
 For a study, condition contrast and paired world label $i$, let $g_{ic}$ denote the oriented score gain with positive values favoring the proposal, let $d_i$ be the within-label difference in [@eq:paired-estimand], and let $\widehat{\Delta}$ be its sample mean over $n$ paired labels. The paired Monte Carlo variance estimate is the second line of [@eq:paired-estimand], with standard error $\widehat{\mathrm{SE}}(\widehat{\Delta})=\sqrt{\widehat{\mathrm{Var}}(\widehat{\Delta})}$. Reported intervals span $\widehat{\Delta}\pm 1.96\,\widehat{\mathrm{SE}}(\widehat{\Delta})$. They describe variability over generated worlds under the specified generator and exclude model misspecification, multiplicity and uncertainty about a real population.
 :::
 
-Definition [@def:primary-contrast] fixes the sign convention, denominator and uncertainty statement used for every paired estimate in the Results. For magnitude comparisons across settings we orient each difference so that positive favors the proposal, keep the same world label $i$ across settings, and calculate
+The convention in [@def:primary-contrast] fixes the sign convention, denominator and uncertainty statement used for every paired estimate in the Results. For magnitude comparisons across settings we orient each difference so that positive favors the proposal, keep the same world label $i$ across settings, and calculate
 
 $$
 s_i=g_{i,\mathrm{stress}}-g_{i,\mathrm{mechanism}}.
@@ -150,4 +150,4 @@ The earlier local recruitment control tests whether duplicated effort reports ca
 An exact copy of a binary effort label leaves its likelihood ratio unchanged. With queue cue two, one quiet label or a known copy of it gives a high-need probability of $3/5$. Treating the copy as independent yields $9/13$. The authored switching threshold of $0.65$ lies between these scores.
 :::
 
-Proposition [@prop:copy-recruitment-threshold] records the threshold crossing certified by `formal/Domain.lean` and reproduced in the domain experiment. Separate finite controls examine the decision-theoretic price of degraded reports [@blackwell1953] and optional sensing: `formal/ReportMarket.lean` and `formal/PaidRead.lean` treat supported decoders under a finite prior, and the acquisition sweep checks whether conditioning a second reading on the first improves expected terminal log loss. These controls share the same information-boundary logic as the main studies but remain synthetic, finite and conditional.
+The crossing in [@prop:copy-recruitment-threshold] is certified by `formal/Domain.lean` and reproduced in the domain experiment. Separate finite controls examine the decision-theoretic price of degraded reports [@blackwell1953] and optional sensing: `formal/ReportMarket.lean` and `formal/PaidRead.lean` treat supported decoders under a finite prior, and the acquisition sweep checks whether conditioning a second reading on the first improves expected terminal log loss. These controls share the same information-boundary logic as the main studies but remain synthetic, finite and conditional.

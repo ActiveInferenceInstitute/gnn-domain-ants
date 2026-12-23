@@ -1,12 +1,12 @@
 # Results
 
-We report the preregistered prospective contrasts first, because the stress contrast is the primary inferential target for each study, then the independent validation sample, the historical paired studies, the generative source-tracing study, the earlier controls, and post hoc exploratory sensitivity analyses. Estimates are paired by world; intervals shown in figures extend 1.96 paired standard errors either side of each mean. Units differ across studies and are kept separate. Figure [@fig:evidence] summarizes the primary contrasts across evidence stages.
+We report the preregistered prospective contrasts first, because the stress contrast is the primary inferential target for each study, then the independent validation sample, the historical paired studies, the generative source-tracing study, the earlier controls, and post hoc exploratory sensitivity analyses. Estimates are paired by world; intervals shown in figures extend 1.96 paired standard errors either side of each mean. Units differ across studies and are kept separate. The primary contrasts across evidence stages are summarized in [@fig:evidence].
 
 ![Primary paired contrasts across evidence stages, oriented so positive values favor the proposed policy. Panel A: generative source-tracing study (lineage versus packets; simulation credits per colony, development 64 and held-out 128 worlds). Panel B: reserve activation (calibrated versus equal marks; task ticks plus deployment cost per tick). Panel C: trail allocation (inspection blend versus trail following; resource units foregone per tick). Within Panels B and C, rows show historical studies (128 worlds per setting), independent validation (512 labels per setting) and prospective replication (512 paired labels shared across settings); whiskers are 1.96 paired standard errors; values are read from the evidence files.](figures/evidence.png){#fig:evidence width=100% fig-alt="Three-panel forest plot of oriented paired gains across generative development 64 and held-out 128 worlds, historical 128-world studies, validation 512-label samples and prospective 512-label samples, with 1.96 paired SE whiskers and direct value labels; positive favors the proposal."}
 
 ## Primary prospective contrasts
 
-The prospective registration fixed protocols and labels before new worlds were drawn, with 512 fresh paired labels per study shared across the mechanism, stress and restoration settings. Lower scores are better; positive gains favor the proposed policy. Table [@tbl:prospective] reports the primary and secondary gains together with win, tie and loss counts.
+The prospective registration fixed protocols and labels before new worlds were drawn, with 512 fresh paired labels per study shared across the mechanism, stress and restoration settings. Lower scores are better; positive gains favor the proposed policy. The primary and secondary gains, win, tie and loss counts, and changed ties are reported in [@tbl:prospective].
 
 | Study and setting | Gain (SE) | Wins | Ties | Losses | Changed ties |
 |:---|---:|---:|---:|---:|---:|
@@ -24,7 +24,7 @@ In Study II, blending fresh private inspections into trail following reduced res
 
 ## Independent validation
 
-The independent validation sample drew 512 fresh labels per study under the mechanism and stress settings and evaluated them with a second implementation and evaluator. Table [@tbl:validation] reports the paired gains and counts. Calibration reduced cost in both settings, and its advantage narrowed as contact rate, reliability and removals changed together. The benefit of independent inspection grew when a persistent trail outlasted the route it described.
+The independent validation sample drew 512 fresh labels per study under the mechanism and stress settings and evaluated them with a second implementation and evaluator. The paired gains and outcome counts are reported in [@tbl:validation]. Calibration reduced cost in both settings, and its advantage narrowed as contact rate, reliability and removals changed together. The benefit of independent inspection grew when a persistent trail outlasted the route it described.
 
 | Study and setting | Gain | SE | Wins | Ties | Losses |
 |:---|---:|---:|---:|---:|---:|
@@ -36,13 +36,13 @@ The independent validation sample drew 512 fresh labels per study under the mech
 
 For Study I, stress changed the mean gain by −0.1787 (paired SE 0.01105). Complete policy outputs differed in 512 mechanism worlds and 512 stress worlds. The recovery endpoint, mean backlog over the first four ticks from the removal or sham checkpoint, had a proposed-minus-comparator contrast of −0.1105 under the mechanism and −0.04736 under stress. Changing the symmetric beta shape from one half to one changed the predicted probability of a stress win from 0.7682 to 0.767. On the development diagnostic with two workers removed per task and no removal separately, the mean four-tick recovery gain was 0.9375 for chance-level weak marks and 0.1328 for marks with accuracy 0.73; the no-removal condition produced zero backlog, as expected.
 
-For Study II, stress changed the mean gain by 0.3904 (paired SE 0.001159), complete policy outputs differed in 512 mechanism worlds and 512 stress worlds, and the six-tick recovery contrast was −0.6622 under the mechanism and −1.189 under stress. Changing the beta shape from one half to one changed the predicted stress win probability from 0.9981 to 0.9961. Both diagnostics and stress contrasts agree with the historical direction and magnitude. Figure [@fig:paired] compares historical 128-world and validation 512-label estimates directly.
+For Study II, stress changed the mean gain by 0.3904 (paired SE 0.001159), complete policy outputs differed in 512 mechanism worlds and 512 stress worlds, and the six-tick recovery contrast was −0.6622 under the mechanism and −1.189 under stress. Changing the beta shape from one half to one changed the predicted stress win probability from 0.9981 to 0.9961. Both diagnostics and stress contrasts agree with the historical direction and magnitude. Historical 128-world and validation 512-label estimates are compared directly in [@fig:paired].
 
 ![Paired gains across historical (128 worlds) and independent validation (512 fresh labels) samples for Study I (task ticks plus deployment cost per tick) and Study II (resource units foregone per tick). Squares mark historical estimates and circles validation estimates; positive values favor the proposed policy after orienting each outcome so lower cost or loss is better. Whiskers extend 1.96 paired standard errors either side of each mean; panels use different units and row sample sizes.](figures/paired.png){#fig:paired width=100% fig-alt="Two-panel forest plot of paired gains across historical 128-world and validation 512-label samples for reserve activation and trail allocation; squares historical, circles validation, whiskers 1.96 paired SE, positive values favor the proposal."}
 
 ## Historical paired studies and derived stress summaries
 
-The historical paired studies used 64 development worlds and 128 worlds in each of the mechanism and stress settings, reusing labels across settings. Tables [@tbl:historical-reserve] and [@tbl:historical-trail] report comparator and proposed policy means, paired differences (proposed minus comparator, so negative values indicate lower cost or loss), paired standard errors and exact ties.
+The historical paired studies used 64 development worlds and 128 worlds in each of the mechanism and stress settings, reusing labels across settings. Comparator and proposed policy means, paired differences (proposed minus comparator, so negative values indicate lower cost or loss), paired standard errors and exact ties are reported in [@tbl:historical-reserve] and [@tbl:historical-trail].
 
 | Setting | Worlds | Comparator | Proposed | Difference | Paired SE | Ties |
 |:---|---:|---:|---:|---:|---:|---:|
@@ -60,7 +60,7 @@ The historical paired studies used 64 development worlds and 128 worlds in each 
 
 In Study I the proposed rule improved the score in 102 stress worlds and worsened it in 26; stored decision records differed in 128 worlds. The stress recovery means were 2.642 for the comparator and 2.597 for the proposal. In Study II the proposed rule improved the score in 128 stress worlds and worsened it in 0, with stored decisions differing in 128 worlds; the stress recovery means were 1.25 for the comparator and 0.03092 for the proposal. These historical results motivated the larger validation and prospective samples.
 
-A score improvement counts as a win. We estimated the chance of a decisive pair and, conditional on a difference, the chance of a win, using independent symmetric beta priors with half-unit shapes. Table [@tbl:predictive] gives the posterior predictive probability of a win in a fresh simulation under each setting, together with the mean stress-minus-mechanism shift from [@eq:stress-shift] and its posterior standard deviation under uniform simplex weights on the observed seed labels.
+A score improvement counts as a win. We estimated the chance of a decisive pair and, conditional on a difference, the chance of a win, using independent symmetric beta priors with half-unit shapes. The posterior predictive probability of a win in a fresh simulation under each setting is given in [@tbl:predictive], together with the mean stress-minus-mechanism shift from [@eq:stress-shift] and its posterior standard deviation under uniform simplex weights on the observed seed labels.
 
 | Study | Mechanism | Stress | Shift | SD |
 |:---|---:|---:|---:|---:|
@@ -80,7 +80,7 @@ The lineage rule reduced held-out Brier loss from 0.19583 to 0.14712, a paired r
 In the exact-copy microcase, three identical high packets from one source at a fair prior and effective mark accuracy 4/5 give posterior 4/5 = 0.8 because the exact copies share one likelihood factor, exactly as one packet would ([@prop:ant-duplicate-posterior]). A queue starting with 3 waiting tasks that receives 4 and serves 5 retains 2 tasks, consistent with [@eq:ant-task-flow].
 :::
 
-The worked example in [@ex:exact-copy-microcase] records both the invariance statement and the queue-conservation check used by the executable and Lean proofs. Figure [@fig:panel7] reports the held-out colony scores across all five policies.
+The worked example in [@ex:exact-copy-microcase] records both the invariance statement and the queue-conservation check used by the executable and Lean proofs. Held-out colony scores across all five policies are reported in [@fig:panel7].
 
 ![Mean simulation credits per colony across 128 held-out worlds (lower is better). Lineage (proposal) averaged 111.98 credits versus 113.42 for packet counting (paired difference −1.442 credits, SE 1.727; 65 worlds favored lineage, 54 packets, 9 tied); frequency averaged 125.16, shuffled 117.13 and lineage sham 78.202.](figures/panel-7.png){#fig:panel7 width=94% fig-alt="Dot-and-interval chart of mean simulation credits per colony across 128 held-out worlds: lineage 111.98, packets 113.42, frequency 125.16, shuffled 117.13, lineage sham 78.202; paired lineage-minus-packets difference −1.442 credits (SE 1.727)."}
 
@@ -104,7 +104,7 @@ $$
 I_i = [g_i(a_1,b_1)-g_i(a_0,b_1)]-[g_i(a_1,b_0)-g_i(a_0,b_0)].
 $$ {#eq:twofactors}
 
-The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid, and in a sequential simulation the same random stream can yield a different event sequence after the first parameter change. Table [@tbl:exploratory-reserve] varies sparse encounter rate under the original three removals and the alternate two removals, and Table [@tbl:exploratory-trail] varies retention under original probe noise 0.12 and alternate probe noise 0.25. Figure [@fig:sensitivity] displays both grids.
+The interaction in [@eq:twofactors] has the units of gain. We average it over 512 labels and calculate the standard error from the paired interactions. A small interaction can coexist with different gains throughout the grid, and in a sequential simulation the same random stream can yield a different event sequence after the first parameter change. The reserve grid in [@tbl:exploratory-reserve] varies sparse encounter rate under the original three removals and the alternate two removals, and the trail grid in [@tbl:exploratory-trail] varies retention under original probe noise 0.12 and alternate probe noise 0.25. Both grids are displayed in [@fig:sensitivity].
 
 | Sparse | Original 3, gain (SE) | Alternate 2, gain (SE) |
 | --- | --- | --- |
@@ -153,7 +153,7 @@ $$ {#eq:omitpairs}
 For oriented contributions $x_i$ and any threshold $z\geq 0$, every deletion of at most $k$ labels satisfies the bound in [@eq:omitpairs]. Each deleted contribution is at most $z$ plus its positive excess over $z$, and sorting contributions from largest to smallest attains the worst removal. If every pair favors one policy, no prefix can erase the lead while retaining at least one label.
 :::
 
-Proposition [@prop:omission-bound] applies the bound in [@eq:omitpairs] regardless of the probability that a particular pair goes missing. We report the smallest prefix that can erase the lead while retaining at least one label; a zero denotes an initial tie, and None possible means every pair favors one policy. Table [@tbl:omissions] gives the result across settings.
+The bound in [@prop:omission-bound] holds regardless of the probability that a particular pair goes missing. We report the smallest prefix that can erase the lead while retaining at least one label; a zero denotes an initial tie, and None possible means every pair favors one policy. Results across settings are reported in [@tbl:omissions].
 
 | Setting | Study I omissions | Study II omissions |
 |:---|---:|---:|
