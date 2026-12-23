@@ -26,3 +26,10 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: uv lock --check
       - run: PYTHON="$(uv python find ${{ matrix.python-version }})" sh run.sh check
+      # `run.sh check` discovers tests/ only; the round-protocol suite lives
+      # under public_core/gnn_round/, so without this step its regressions
+      # never run.
+      - name: Round protocol regressions
+        run: |
+          export PYTHON="$(uv python find '${{ matrix.python-version }}')"
+          PYTHONPATH=public_core:vendor:. "$PYTHON" -m unittest gnn_round.test_round -v
