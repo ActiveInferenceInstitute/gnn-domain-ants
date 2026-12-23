@@ -2,7 +2,7 @@ paper:
   title: Contact reliability and adaptive allocation in simulated ant colonies
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Paired mean gains with standard errors for Task cost saved and Resource loss avoided under two alternative settings.
+    alt: Graphical abstract for two linked paired-world simulation studies. Study I (reserve activation, 512 paired labels) reports a prospective stress reduction in task ticks plus deployment cost of 0.06072 units per tick (paired SE 0.00752; 381 wins, 5 ties, 126 losses). Study II (trail allocation, 512 paired labels) reports a prospective stress reduction in resource loss of 0.5837 units foregone per tick (paired SE 0.00095; 512 wins, 0 losses).
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md

@@ -14861,6 +14861,52 @@
       },
       "sha256": "a41d3da6501062d4d1a1f4f1aa5f26aa37dbe6eae5eeae10e8b0b6a6ff418d43"
     },
+    "studies/primary/design.json": {
+      "data": {
+        "action": "reserve_assignment",
+        "baseline": "equal_marks",
+        "direction": "min",
+        "latent": "task_demand",
+        "limitation": "Two task queues, a pooled reserve and known channel calibration idealize individual behavior.",
+        "mechanism": "Weight origin marks by channel-specific log likelihood instead of counting them equally.",
+        "name": "Encounter quality and reserve activation",
+        "observation": "encounter_marks",
+        "parameters": {
+          "checkpoint": 7,
+          "contacts": 12,
+          "dense": 0.82,
+          "deployment_cost": 0.18,
+          "persistence": 0.81,
+          "removal": 2,
+          "sparse": 0.28,
+          "strong": 0.85,
+          "ticks": 24,
+          "weak_clean": 0.73,
+          "weak_noisy": 0.51
+        },
+        "proposal": "calibrated_marks",
+        "question": "Does calibrating contact marks improve reserve activation across encounter rates and worker removals?",
+        "recovery": "Mean backlog over the first four ticks from the removal or sham checkpoint.",
+        "settings": {
+          "development": {
+            "sparse": 0.4,
+            "weak_noisy": 0.57
+          },
+          "mechanism": {
+            "sparse": 0.28,
+            "weak_noisy": 0.51
+          },
+          "stress": {
+            "removal": 3,
+            "sparse": 0.15,
+            "weak_noisy": 0.5
+          }
+        },
+        "stress": "Cross encounter rate, precision of weak marks and active removal on shared demand draws.",
+        "unit": "task ticks plus deployment cost per tick"
+      },
+      "sha256": "f8b80e943f0f88dedd9ee7a8af4bf68cc86fbf1734a9a79874ce841183a1a147"
+    },
     "studies/primary/protocol.json": {
       "data": {
         "baseline": "equal_marks",
@@ -14904,6 +14950,51 @@
         "unit": "task ticks plus deployment cost per tick"
       },
       "sha256": "71667c6a8ed4a366d81ad7887241f3795091d5abc8863c014396d21d5405d327"
+    },
+    "studies/second/design.json": {
+      "data": {
+        "action": "forager_allocation",
+        "baseline": "trail_following",
+        "direction": "min",
+        "latent": "route_yield",
+        "limitation": "Controlled trail deposition omits feedback between each policy's recruitment and pheromone.",
+        "mechanism": "Blend persistent trail intensity with fresh private route inspections.",
+        "name": "Trail allocation after route disruption",
+        "observation": "route_signals",
+        "parameters": {
+          "advantaged": 0.88,
+          "alternative": 0.59,
+          "disruption": 10,
+          "duration": 8,
+          "foragers": 5,
+          "obstruction": 0.45,
+          "probe_noise": 0.12,
+          "probe_weight": 0.72,
+          "retention": 0.83,
+          "ticks": 28
+        },
+        "proposal": "inspection_blend",
+        "question": "Can fresh inspections reduce the cost of following persistent trails when a route deteriorates?",
+        "recovery": "Mean opportunity loss in the first six ticks following the obstruction.",
+        "settings": {
+          "development": {
+            "obstruction": 0.37,
+            "retention": 0.68
+          },
+          "mechanism": {
+            "obstruction": 0.45,
+            "retention": 0.83
+          },
+          "stress": {
+            "duration": 12,
+            "obstruction": 0.54,
+            "retention": 0.93
+          }
+        },
+        "stress": "A temporary obstruction lowers yield on the previously better route while pheromone persists.",
+        "unit": "resource units foregone per tick"
+      },
+      "sha256": "2427ef958f2a9d78137e31e14dced1df30435cbd9f620ef31882d847a64336ce"
     },
     "studies/second/protocol.json": {
       "data": {
