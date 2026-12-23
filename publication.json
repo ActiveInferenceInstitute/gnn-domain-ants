@@ -1,15 +1,15 @@
 {
-  "alt": "Paired mean gains with standard errors for Task cost saved and Resource loss avoided under two alternative settings.",
+  "alt": "Graphical abstract for two linked paired-world simulation studies. Study I (reserve activation, 512 paired labels) reports a prospective stress gain of 0.06072 task-cost units per tick (SE 0.00752; 381 of 512 worlds favor calibration). Study II (trail allocation, 512 paired labels) reports a prospective stress gain of 0.5837 resource units foregone per tick avoided (SE 0.00095; 512 of 512 worlds favor inspection blending).",
   "category": "Collective behavior",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "5e0870992f2683ffad1f44aaf855f01c13ca0c44560d1516e8a57778a6259509",
-    "scripts/offline.py": "278d516dc6b46190856a93620522cc5e9111ce4a88f76f62224bb475ebad80ba",
-    "tests/test_publication.py": "dabb28a90cedaa53caf037f2c54b4944ecc5c9f6cde9bf586f43cfc4f5126a32"
+    "scripts/illustrate.py": "4952a9583fe3db37799e69f54171b219825fcf1db7e3b20f02aae2e227d4b63f",
+    "scripts/offline.py": "7969621f99ecfbbb43749cda94bbeb1fd4304caba3bb34009724458a35c96a73",
+    "tests/test_publication.py": "7d82e27629e4d541ed62535c32e234f32069093cb429ecd13e6677de7ba193e8"
   },
   "doi": "10.5281/zenodo.25247915",
-  "heading": "When a trail outlasts its information",
+  "heading": "Reliable contacts and fresh inspections improve simulated allocation",
   "previous": "af51dfa6cca8821e091889d382dce1da372a81fc",
   "studies": [
     "Task cost saved",
