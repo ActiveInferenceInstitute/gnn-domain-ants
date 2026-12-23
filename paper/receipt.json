@@ -18,6 +18,7 @@
   "integration_sha256": "d8102bfa80520a8bbc9422dcaea92339070c3b65e423c4e4773b56eab9d90545",
   "offline_sha256": "3d243f6726de56239aac91442ac88d01386493d9b929f2081b7dec5b3c150f33",
   "figures": 12,
+  "pages": 30,
   "mathml": 74,
   "numbered_equations": {
     "ant-task-flow": "1",
@@ -40,8 +41,8 @@
   "model_study_sha256": "0a7d6bf8da1a98adea217c5475c62eb0a6331534aeffcd5a3e2aee3a3a77b6ce",
   "acquisition_sha256": "ed24a9f2502e4ea83e6f6eb94a4dfd27b505960346e76fedd387fc62af3132de",
   "internal_links": 102,
-  "commit": "cc7f50093ba70e24c100dfd2f69f20ac4f8f4e66",
-  "pdf_sha256": "78e22c56670373297f502de3d12fe6dc2b0c508d7d1da8a0a2e4df2f162da3ee",
+  "commit": "1b6ddc4f02d5281b1424199e698166e56e7cc438",
+  "pdf_sha256": "351c1120fde1e01250a69a8dc49339a1017e3974f6c49edc50f76f81610bb7f9",
   "pilot_sha256": "3ff71b8519865cbb15f83d80389f7bab485b2e7b479c23eece7cac56e0732966",
   "robustness_sha256": "2c9ebf6a99843fb770ccc0839ce803c7486201368bab15e83f8ab1ddb4372fc8"
 }
