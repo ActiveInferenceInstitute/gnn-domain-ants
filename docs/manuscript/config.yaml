@@ -2,7 +2,7 @@ paper:
   title: Contact reliability and adaptive allocation in simulated ant colonies
   cover:
     image: docs/manuscript/figures/cover.png
-    alt: Graphical abstract for two linked paired-world simulation studies. Study I (reserve activation, 512 paired labels) reports a prospective stress gain of 0.06072 task-cost units per tick (SE 0.00752; 381 of 512 worlds favor calibration). Study II (trail allocation, 512 paired labels) reports a prospective stress gain of 0.5837 resource units foregone per tick avoided (SE 0.00095; 512 of 512 worlds favor inspection blending).
+    alt: Graphical abstract for two linked paired-world simulation studies. Study I (reserve activation, 512 paired labels) reports a prospective stress reduction in task ticks plus deployment cost of 0.06072 units per tick (paired SE 0.00752; 381 wins, 5 ties, 126 losses). Study II (trail allocation, 512 paired labels) reports a prospective stress reduction in resource loss of 0.5837 units foregone per tick (paired SE 0.00095; 512 wins, 0 losses).
   frontmatter:
   - 00a_plate.md
   - 00b_plate.md

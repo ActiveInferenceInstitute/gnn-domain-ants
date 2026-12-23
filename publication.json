@@ -1,10 +1,10 @@
 {
-  "alt": "Graphical abstract for two linked paired-world simulation studies. Study I (reserve activation, 512 paired labels) reports a prospective stress gain of 0.06072 task-cost units per tick (SE 0.00752; 381 of 512 worlds favor calibration). Study II (trail allocation, 512 paired labels) reports a prospective stress gain of 0.5837 resource units foregone per tick avoided (SE 0.00095; 512 of 512 worlds favor inspection blending).",
+  "alt": "Graphical abstract for two linked paired-world simulation studies. Study I (reserve activation, 512 paired labels) reports a prospective stress reduction in task ticks plus deployment cost of 0.06072 units per tick (paired SE 0.00752; 381 wins, 5 ties, 126 losses). Study II (trail allocation, 512 paired labels) reports a prospective stress reduction in resource loss of 0.5837 units foregone per tick (paired SE 0.00095; 512 wins, 0 losses).",
   "category": "Collective behavior",
   "components": {
     "exploratory/sensitivity.py": "1e7726c59541be79ebec419bbbd59df39bccbdf819036d1bc55d5644037a3348",
     "exploratory/test_sensitivity.py": "3bdbfcad968819391d7af17ad84b6ae1a2a440446fa65263ec2ab86f2d77cbad",
-    "scripts/illustrate.py": "4952a9583fe3db37799e69f54171b219825fcf1db7e3b20f02aae2e227d4b63f",
+    "scripts/illustrate.py": "8b6ad804edcaa264054232944fe6f2269d644535ce72824e5a78ec21a46e3f6b",
     "scripts/offline.py": "68aff3948ab8d49c6e034e3cbc1170992eb67d67e6d96631601611e8a3cc9ee3",
     "tests/test_publication.py": "7d82e27629e4d541ed62535c32e234f32069093cb429ecd13e6677de7ba193e8"
   },

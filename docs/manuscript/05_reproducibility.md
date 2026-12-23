@@ -9,7 +9,7 @@ PYTHON=python3.15 sh run.sh check
 PYTHON=python3.14 sh run.sh check
 ```
 
-`sh run.sh quick` verifies receipt integrity and replays two worlds; `sh run.sh evidence` evaluates both environments and the earlier controls, regenerates the registered measurements and checks that evidence files remain unchanged. `sh run.sh full` replays the controls and both paired studies. The exploratory grids are verified separately:
+`sh run.sh quick` runs a reduced replay of the generative and historical studies against their committed evidence; `sh run.sh evidence` evaluates both environments and the earlier controls and regenerates the tracked evidence files. The build regenerates `data/measurements.json` with `scripts/register.py` and requires evidence, data and manuscript sources to match the committed files. `sh run.sh full` replays the controls and both paired studies. The exploratory grids are verified separately:
 
 ```sh
 python3.15 -I -B exploratory/sensitivity.py . primary --check exploratory/primary.json
@@ -17,11 +17,11 @@ python3.15 -I -B exploratory/sensitivity.py . second --check exploratory/second.
 python3.15 -I -B exploratory/test_sensitivity.py
 ```
 
-The manuscript figures are generated deterministically offline from the measured JSON with matplotlib and PIL; for a standalone figure refresh use a rendering environment with those packages, for example `python3.15 scripts/illustrate.py` when the pinned renderer interpreter is selected, or `sh run.sh paper` in the documented pinned Template checkout. The build recomputes evidence, checks that generated evidence and figures match the committed source, and validates PDF, web HTML and offline HTML before copying artifacts into `paper/`. The offline receipt is `paper/receipt.json`; it records page, figure, formal-block and numbered-equation inventories alongside source digests.
+The manuscript figures are generated deterministically offline from the measured JSON with matplotlib, Pillow and PyYAML; for a standalone figure refresh use an interpreter that provides those packages, such as the pinned Template rendering environment, or run `sh run.sh paper` in the documented pinned Template checkout. The build recomputes evidence, checks that generated evidence, data and figures match the committed source, and validates PDF, web HTML and offline HTML before copying artifacts into `paper/`. The offline receipt is `paper/receipt.json`; it records page, figure, formal-block and numbered-equation inventories alongside source digests.
 
 ## Evidence file map
 
-The file map in [@tbl:evidence-map] connects the reported claims to the local evidence records. All files are tracked in the repository and are regenerated or checked by `sh run.sh evidence`; no external network service is used.
+The file map in [@tbl:evidence-map] connects the reported claims to the local evidence records. All listed files are tracked in the repository and are regenerated or verified by the commands described in this section; no external network service is used.
 
 | Evidence file | Role in the manuscript | Main scope |
 |:---|:---|:---|
@@ -36,7 +36,7 @@ The file map in [@tbl:evidence-map] connects the reported claims to the local ev
 | `exploratory/primary.json`, `exploratory/second.json`, `exploratory/margins.json` | Two-assumption grids, interactions, changed-record counts and omission margins | Post hoc; reuse public labels; no independent replication |
 | `evidence/domain-check.json` | Duplicate effort-label counterfactual and threshold crossing | One-decision synthetic channel |
 | `evidence/report-market.json`, `evidence/acquisition.json`, `evidence/model-study.json` | Decision-theoretic pricing, optional sensing and earlier source-counting controls | Finite enumerated models and authored fixture |
-| `formal/Domain.lean`, `formal/Paired.lean`, `formal/ReportMarket.lean`, `formal/PaidRead.lean`, `formal/obligations.json` | Conditional posterior, queue, threshold, trail-retention and report-pricing results | Constructed examples and stated assumptions; no field validation |
+| `formal/Domain.lean`, `formal/Paired.lean`, `formal/Integrated.lean`, `formal/ReportMarket.lean`, `formal/PaidRead.lean`, `formal/Validation.lean`, `formal/obligations.json`, `formal/integrated-obligations.json` | Conditional posterior, queue, threshold, trail-retention, decision-boundary, report-pricing and validation results | Constructed examples and stated assumptions; no field validation |
 | `studies/primary/`, `studies/second/` | Protocols, designs, implementations, settings and validation scripts | Pinned study records and random draws |
 : Evidence file map from reported claims to local records and their scope. {#tbl:evidence-map}
 
@@ -44,7 +44,7 @@ The file map in [@tbl:evidence-map] connects the reported claims to the local ev
 
 The preassigned held-out contrast is displayed in [@fig:panel7], which subtracts the mean for packet counting from the mean for lineage within matched worlds and reports simulation credits per colony. The ordered ledgers retain ties and the scores of alternative policies. Apparent differences across the opening panels and this comparison may reflect different environments or different outcome definitions.
 
-The versioned GNN reader [@gnnsoftware], ontology export [@ontologyvfive] and finite-law routines [@fepsoftware] are authenticated locally. The round-trip check binds the numerical settings and declared roles in `models/v2.gnn.md` to the experiment. A valid graph can still omit a causal dependency. The Lean modules in `formal/` state the assumptions of the mathematical results; their proofs cover the stated identities and implications, and `formal/obligations.json` indexes the mathematical obligations and assumptions. Simulation accuracy, implementation fidelity and correspondence with observations require separate checks. A local rendering environment and the separate proof environment are required only for those additional checks.
+The versioned GNN reader [@gnnsoftware], ontology export [@ontologyvfive] and finite-law routines [@fepsoftware] are authenticated locally. The round-trip check binds the numerical settings and declared roles in `models/v2.gnn.md` to the experiment. A valid graph can still omit a causal dependency. The Lean modules in `formal/` state the assumptions of the mathematical results; their proofs cover the stated identities and implications, and `formal/obligations.json` and `formal/integrated-obligations.json` index the mathematical obligations and assumptions. Simulation accuracy, implementation fidelity and correspondence with observations require separate checks. A local rendering environment is required for the PDF build, and the separate proof environment is required only for the Lean checks.
 
 The separate comparison of experiments [@blackwell1953] prices a degraded report for logarithmic prediction. Its units are nats; policy rankings under other losses require their own evaluation. The companion guide gives the derivations and separate proofs, and the implementation of each control remains in this repository. The domain counterfactual, report-market pricing and optional-sensing sweep are finite, conditional checks rather than empirical findings.
 

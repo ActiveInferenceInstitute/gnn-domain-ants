@@ -55,7 +55,7 @@ def num(value: float, sig: int = 4) -> str:
     if av >= 100:
         decimals = 2
     else:
-        decimals = max(0, min(6, sig - 1 - math.floor(math.log10(av))))
+        decimals = max(0, min(7, sig - 1 - math.floor(math.log10(av))))
     text = f"{value:.{decimals}f}".rstrip("0").rstrip(".")
     if text in ("-0", ""):
         text = "0"
@@ -224,7 +224,7 @@ def draw_study_card(
     forest_top = schem_bottom + 38
     raw_values = [r[1] for r in rows]
     raw_se = [r[2] for r in rows]
-    plot_left = x0 + 150
+    plot_left = x0 + 205
     plot_right = x0 + 610
     label_x = x1 - 34
     axis_y = forest_top + 192
@@ -235,7 +235,6 @@ def draw_study_card(
     hi = max(v + 1.96 * s for v, s in zip(raw_values, raw_se))
     span = hi - lo if hi > lo else 1.0
     zero_x = plot_left + (0 - lo) / span * (plot_right - plot_left)
-    draw.line((zero_x, forest_top + 8, zero_x, axis_y), fill=SLATE, width=2)
     for i, (label, value, se) in enumerate(rows):
         cy = forest_top + 30 + i * 48
         is_stress = label.lower() == "stress"
@@ -252,6 +251,7 @@ def draw_study_card(
         marker_r = 10 if is_stress else 8
         draw.ellipse((px - marker_r, cy - marker_r, px + marker_r, cy + marker_r), fill=color, outline=WHITE, width=2)
         txt(draw, (label_x, cy), f"{num(value)} (SE {num(se)})", 20, color if is_stress else MUTED, mono=True, anchor="rm")
+    draw.line((zero_x, forest_top + 8, zero_x, axis_y), fill=SLATE, width=2)
 
     big_y = forest_top + 275
     draw.line((x0 + 36, big_y - 34, x1 - 36, big_y - 34), fill=RULE, width=2)
@@ -491,11 +491,23 @@ def plates(pilot: dict, edition: dict) -> None:
                 d.polygon(((x_end, cy - 18), (x_end + 18, cy + 16), (x_end - 18, cy + 16)), fill=accent)
             txt(d, (x1 - 34, cy), f"{value} / {denom}", 32, accent if value else MUTED, True, mono=True, anchor="rm")
     d.rounded_rectangle((68, 878, 1732, 940), radius=14, fill=PALE, outline=RULE, width=2)
-    txt(d, (96, 909), "Only age-only activated reserves after inactive-worker removal (4 / 4 versus 0 / 4 for threshold and inferred).", 24, INK, max_width=1610)
+    inactive_other = str(values[3]) if values[3] == values[5] else f"{values[3]} and {values[5]}"
+    active_text = (
+        f"{values[0]} / {active_survivors} each"
+        if values[0] == values[1] == values[2]
+        else ", ".join(f"{value} / {active_survivors}" for value in values[:3])
+    )
+    txt(
+        d, (96, 909),
+        f"Only age-only activated reserves after inactive-worker removal ({values[4]} / {inactive_survivors} versus "
+        f"{inactive_other} / {inactive_survivors} for threshold and inferred).",
+        24, INK, max_width=1610,
+    )
     plate_footer(
         d, edition, interpretations[1],
         f"Authored pilot fixture · {workers} workers · seed {seed} · active and inactive removal arms · single colony, no sampling interval",
-        "All policies activate reserves after active removal (8 / 8 each); after inactive-worker removal only age-only activates (4 / 4).",
+        f"All policies activate reserves after active removal ({active_text}); after inactive-worker removal "
+        f"only age-only activates ({values[4]} / {inactive_survivors}).",
         "Source: evidence/pilot.json (panels[1], runs); scripts/illustrate.py",
     )
     save_pil(im, FIG / "panel-2.png")
@@ -742,9 +754,13 @@ def panel5_figure() -> None:
     for spine in ("left", "bottom"):
         ax.spines[spine].set_visible(False)
     ax.set_title("Active-removal backlog differs in many matched series pairs", loc="left", fontsize=17, fontweight="bold", pad=28)
-    fig.text(0.024, 0.918, f"{total_different} of {total_feasible} feasible pairs across four seeds and three regimes differed", fontsize=12.5, color=MUTED)
+    fig.text(0.024, 0.918, f"{total_different} of {total_feasible} feasible pairs across {len(data['seeds'])} seeds and {len(regimes)} regimes differed", fontsize=12.5, color=MUTED)
     ax.legend(loc="lower center", bbox_to_anchor=(0.5, -0.34), ncol=2, frameon=False, fontsize=11.5)
-    fig.text(0.5, 0.025, "Bar width = 4 feasible pairs; ties are shown separately. High demand had 4 unavailable arm pairs.", ha="center", fontsize=11, color=MUTED)
+    unavailable_note = (
+        f"; {regimes[-1]['label'].lower()} had {unavailable[-1]} unavailable arm pairs"
+        if unavailable[-1] else ""
+    )
+    fig.text(0.5, 0.025, f"Bar width = {max(feasible)} feasible pairs; ties are shown separately{unavailable_note}.", ha="center", fontsize=11, color=MUTED)
     save_figure(fig, FIG / "panel-5.png")
 
 
@@ -767,8 +783,9 @@ def panel6_figure() -> None:
     ax.set_ylim(-0.65, len(repeats) - 0.35)
     for yy, mean in zip(y, means):
         ax.annotate(
-            f"{num(mean, 4)} task-ticks", (mean, yy), xytext=(0, 17), textcoords="offset points",
-            ha="center", va="bottom", color=INK, fontsize=12.5, fontweight="bold",
+            f"{num(mean, 4)} task-ticks", (mean, yy), xytext=(-10, 17), textcoords="offset points",
+            ha="right", va="bottom", color=INK, fontsize=12.5, fontweight="bold",
+            bbox=dict(boxstyle="round,pad=0.12", facecolor="white", edgecolor="none", alpha=0.9),
         )
     ax.set_yticks(y, [f"{num(r)}" for r in repeats], fontsize=14)
     ax.set_ylabel("Repeat probability", fontsize=13, labelpad=10)
@@ -935,8 +952,9 @@ def sensitivity_figure() -> None:
             all_high.extend(c["gain"][0] + 1.96 * c["gain"][1] for c in cells)
             for j, c in enumerate(cells):
                 if j in (0, len(cells) - 1):
+                    label = f"{c['gain'][0]:.3f}" if c["gain"][0] >= 0.1 else f"{c['gain'][0]:.4f}"
                     ax.annotate(
-                        f"{num(c['gain'][0], 3)}", (j + offset, c["gain"][0]),
+                        label, (j + offset, c["gain"][0]),
                         textcoords="offset points", xytext=(0, 12 if i == 0 else -18),
                         ha="center", fontsize=9.5, color=color, fontweight="bold",
                     )
@@ -985,9 +1003,10 @@ def evidence_figure() -> None:
     panels = []
     gen_rows = []
     direction = 1 if gen["spec"]["direction"] == "max" else -1
+    phase_label = {"development": "Development", "heldout": "Held-out"}
     for phase in ("development", "heldout"):
         c = gen["phases"][phase]["contrast"]
-        gen_rows.append((f"{phase.capitalize()} ({gen['phases'][phase]['n']})", direction * c["mean"], c["se"], "historical"))
+        gen_rows.append((f"{phase_label[phase]} ({gen['phases'][phase]['n']})", direction * c["mean"], c["se"], "historical"))
     panels.append(("A  Source-tracing study · lineage versus packets", "Simulation credits per colony", gen_rows))
 
     for key, title, unit in (
@@ -1110,12 +1129,13 @@ def figure_metadata() -> dict[str, dict]:
             f"(seed {pilot['seed']}, {fixture['followup_ticks']} follow-up ticks): Threshold {p1[0]}, Age-only {p1[1]}, Inferred {p1[2]}."
         ),
     }
+    inactive_other = str(p2[3]) if p2[3] == p2[5] else f"{p2[3]} and {p2[5]}"
     meta["panel2"] = {
         "filename": "panel-2.png",
         "label": "fig:panel2",
         "caption": (
             f"Reserve activation after worker removal in the pilot fixture. Under active removal all three policies activated {p2[0]} of {active_reserve} surviving reserve workers; "
-            f"under inactive-worker removal only age-only activated reserves ({p2[4]} of {inactive_reserve}, versus 0 for threshold and inferred; "
+            f"under inactive-worker removal only age-only activated reserves ({p2[4]} of {inactive_reserve}, versus {inactive_other} for threshold and inferred; "
             f"single fixture, seed {pilot['seed']})."
         ),
         "alt": (
@@ -1135,12 +1155,13 @@ def figure_metadata() -> dict[str, dict]:
             f"Inferred {p3[2]}, with shared sham reference line at {runs[('threshold', 'sham')]['first_ten_tasks']}."
         ),
     }
+    switch_other = str(p4[0]) if p4[0] == p4[2] else f"{p4[0]} and {p4[2]}"
     meta["panel4"] = {
         "filename": "panel-4.png",
         "label": "fig:panel4",
         "caption": (
             f"Task switches during sham handling in the pilot fixture, where no workers were removed ({runs[('threshold', 'sham')]['survivors']} survivors). "
-            f"Age-only scheduling switched workers {p4[1]} times, whereas threshold and inferred switched 0 times (single fixture, seed {pilot['seed']})."
+            f"Age-only scheduling switched workers {p4[1]} times, whereas threshold and inferred switched {switch_other} times (single fixture, seed {pilot['seed']})."
         ),
         "alt": (
             f"Lollipop chart of task switches during sham handling with no workers removed: Threshold {p4[0]}, Age-only {p4[1]}, Inferred {p4[2]}."
