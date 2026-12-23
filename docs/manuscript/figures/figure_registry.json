@@ -3,73 +3,100 @@
   "figures": [
     {
       "filename": "panel-1.png",
-      "caption": "The local-cue policies accumulated less unfinished work than the age-only policy.",
+      "caption": "After active-worker removal in the authored pilot fixture (24 workers, seed 17), the threshold and inferred local-cue policies each accumulated 21 backlog task-ticks versus 223 for age-only scheduling (80 follow-up ticks; single fixture, no sampling interval).",
       "label": "fig:panel1",
       "metadata": {
-        "alt_text": "task-ticks. Threshold 21, Age-only 223, Inferred 21."
+        "alt_text": "Horizontal bar chart of backlog task-ticks after active removal in a 24-worker authored fixture (seed 17, 80 follow-up ticks): Threshold 21, Age-only 223, Inferred 21."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-2.png",
-      "caption": "Only the age-only policy activated reserve workers after inactive-worker removal.",
+      "caption": "Reserve activation after worker removal in the pilot fixture. Under active removal all three policies activated 8 of 8 surviving reserve workers; under inactive-worker removal only age-only activated reserves (4 of 4, versus 0 for threshold and inferred; single fixture, seed 17).",
       "label": "fig:panel2",
       "metadata": {
-        "alt_text": "workers. Threshold active 8, Age-only active 8, Inferred active 8, Threshold inactive 0, Age-only inactive 4, Inferred inactive 0."
+        "alt_text": "Split dot plot of activated reserve workers in a 24-worker pilot fixture: under active removal Threshold 8, Age-only 8, Inferred 8 of 8 survivors; under inactive removal Threshold 0, Age-only 4, Inferred 0 of 4 survivors."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-3.png",
-      "caption": "The threshold and inferred policies kept pace with the shared sham throughput after active-worker removal.",
+      "caption": "Tasks completed in the first ten follow-up ticks after active-worker removal in the pilot fixture. Threshold and inferred each completed 125 tasks, matching the shared sham level of 125, while age-only completed 106 (single fixture, seed 17).",
       "label": "fig:panel3",
       "metadata": {
-        "alt_text": "tasks. Threshold 125, Age-only 106, Inferred 125."
+        "alt_text": "Horizontal bars of tasks in the first ten follow-up ticks after active removal: Threshold 125, Age-only 106, Inferred 125, with shared sham reference line at 125."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-4.png",
-      "caption": "Age-only scheduling switched workers even when sham handling removed nobody.",
+      "caption": "Task switches during sham handling in the pilot fixture, where no workers were removed (24 survivors). Age-only scheduling switched workers 8 times, whereas threshold and inferred switched 0 times (single fixture, seed 17).",
       "label": "fig:panel4",
       "metadata": {
-        "alt_text": "switches. Threshold 0, Age-only 8, Inferred 0."
+        "alt_text": "Lollipop chart of task switches during sham handling with no workers removed: Threshold 0, Age-only 8, Inferred 0."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-5.png",
-      "caption": "Each bar counts matched series with unequal total backlog after removing active workers.",
+      "caption": "Matched active-removal series with unequal total backlog across four seeds and three regimes of the authored fixture. Each bar splits a regime's 4 feasible pairs into pairs with different backlog (2, 2 and 3) and ties (2, 2 and 1); high demand also had 4 unavailable arm pairs. Overall, 7 of 12 feasible pairs differed.",
       "label": "fig:panel5",
       "metadata": {
-        "alt_text": "pairs with different backlog. Fixture 2, Rare cues 2, High demand 3."
+        "alt_text": "Stacked horizontal bars of matched active-removal pairs with different backlog versus ties: Fixture 2 of 4, Rare cues 2 of 4, High demand 3 of 4; 7 of 12 feasible pairs differ."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-6.png",
-      "caption": "Mean packet-minus-source backlog contrast after subtracting the sham contrast, across 16 matched removal histories.",
+      "caption": "Sham-adjusted packet-minus-source backlog contrast across 16 matched removal histories (unit: task-ticks; negative values indicate lower backlog under packet counting). Points show means at repeat probabilities 0, 0.55 and 1 (−2.375, −3.5 and −29.688 task-ticks); whiskers extend ±1.96 paired SE (6.103, 6.101 and 22.61; all intervals span zero).",
       "label": "fig:panel6",
       "metadata": {
-        "alt_text": "task-ticks of backlog. 0 −2.375, 0.55 −3.5, 1 −29.688."
+        "alt_text": "Point-interval plot of sham-adjusted packet-minus-source backlog contrast in task-ticks across repeat probabilities 0, 0.55 and 1: means −2.375, −3.5 and −29.688 with 1.96-SE whiskers 6.103, 6.101 and 22.61 spanning zero."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "panel-7.png",
-      "caption": "Mean simulation credits per colony across the held-out worlds. Lower values are preferred. The first two rows form the paired comparison.",
+      "caption": "Mean simulation credits per colony across 128 held-out worlds (lower is better). Lineage (proposal) averaged 111.98 credits versus 113.42 for packet counting (paired difference −1.442 credits, SE 1.727; 65 worlds favored lineage, 54 packets, 9 tied); frequency averaged 125.16, shuffled 117.13 and lineage sham 78.202.",
       "label": "fig:panel7",
       "metadata": {
-        "alt_text": "simulation credits per colony. packets 113.42, lineage 111.98, frequency 125.16, lineage sham 78.202, shuffled 117.13."
+        "alt_text": "Dot-and-interval chart of mean simulation credits per colony across 128 held-out worlds: lineage 111.98, packets 113.42, frequency 125.16, shuffled 117.13, lineage sham 78.202; paired lineage-minus-packets difference −1.442 credits (SE 1.727)."
       },
       "generated_by": "scripts/illustrate.py"
     },
     {
       "filename": "paired.png",
-      "caption": "Squares show the original 128 pairs and circles the 512 new pairs. Whiskers extend 1.96 paired standard errors either side of each mean. Panels use different units.",
+      "caption": "Paired gains across historical (128 worlds) and independent validation (512 fresh labels) samples for Study I (task ticks plus deployment cost per tick) and Study II (resource units foregone per tick). Squares mark historical estimates and circles validation estimates; positive values favor the proposed policy after orienting each outcome so lower cost or loss is better. Whiskers extend 1.96 paired standard errors either side of each mean; panels use different units and row sample sizes.",
       "label": "fig:paired",
       "metadata": {
-        "alt_text": "Original and independently generated estimates under mechanism and stress. Positive differences favor the proposed rule."
+        "alt_text": "Two-panel forest plot of paired gains across historical 128-world and validation 512-label samples for reserve activation and trail allocation; squares historical, circles validation, whiskers 1.96 paired SE, positive values favor the proposal."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "design.png",
+      "caption": "Design at a glance for the two linked paired-world studies. Both studies compare a proposed policy with a baseline on the same exogenous world, observation stream and checkpoint, with hidden states never observed. Study I manipulates encounter rate, weak-channel accuracy and active-worker removal; Study II manipulates trail retention, obstruction depth and duration. Historical studies use 64 development and 128 evaluation worlds per setting; independent validation and prospective replication use 512 paired labels per study. Prospective labels are shared across mechanism, stress and restoration settings; restoration changes one factor of the stress setting back to its mechanism value.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Protocol schematic of two linked paired-world studies showing hidden state, observed signals, proposed versus baseline policy, primary outcome units, settings, and sample sizes of 64 development, 128 historical evaluation, 512 validation and 512 prospective labels."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "sensitivity.png",
+      "caption": "Exploratory two-assumption sensitivity grids reusing the 512 prospective labels per study. Left: Study I gain (task ticks plus deployment cost per tick) across sparse encounter rates under 3 versus 2 active removals; interaction 0.038686 (SE 0.01015). Right: Study II gain (resource units foregone per tick) across trail retention under probe noise 0.12 versus 0.25; interaction 0.017972 (SE 0.001891). Lines join evaluated settings; points show paired means and whiskers ±1.96 paired SE. These post hoc analyses are descriptive and reuse labels.",
+      "label": "fig:sensitivity",
+      "metadata": {
+        "alt_text": "Two-panel line chart of exploratory sensitivity gains over sparse encounter rate (removal 3 versus 2) and trail retention (probe noise 0.12 versus 0.25), each with 512 paired labels, means with 1.96 paired SE whiskers and interaction estimates 0.038686 and 0.017972."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "evidence.png",
+      "caption": "Primary paired contrasts across evidence stages, oriented so positive values favor the proposed policy. Panel A: generative source-tracing study (lineage versus packets; simulation credits per colony, development 64 and held-out 128 worlds). Panel B: reserve activation (calibrated versus equal marks; task ticks plus deployment cost per tick). Panel C: trail allocation (inspection blend versus trail following; resource units foregone per tick). Within Panels B and C, rows show historical studies (128 worlds per setting), independent validation (512 labels per setting) and prospective replication (512 paired labels shared across settings); whiskers are 1.96 paired standard errors; values are read from the evidence files.",
+      "label": "fig:evidence",
+      "metadata": {
+        "alt_text": "Three-panel forest plot of oriented paired gains across generative development 64 and held-out 128 worlds, historical 128-world studies, validation 512-label samples and prospective 512-label samples, with 1.96 paired SE whiskers and direct value labels; positive favors the proposal."
       },
       "generated_by": "scripts/illustrate.py"
     }
