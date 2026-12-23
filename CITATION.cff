@@ -8,6 +8,10 @@ license: Apache-2.0
 version: 2026.12.23
 abstract: How does an ant colony respond when available signals become unreliable? We studied two synthetic problems, allocating workers after removals and choosing routes after a trail becomes obsolete. In a preregistered replication with 512 fresh paired worlds per study, weighting contact marks by reliability saved 0.06072 task and movement cost units under stress (paired standard error 0.00752). Inspecting a route saved 0.5837 resource units per tick (0.00095). Returning to sparser encounters changed the value of weighting marks only slightly. Faster trail decay reduced the benefit of inspection by allowing obsolete signals to fade sooner. The contrast motivates separate measurements of encounter opportunities and information quality. Colony-level recovery alone cannot reveal which cues an individual worker used.
 repository-code: https://github.com/ActiveInferenceInstitute/gnn-domain-ants
+identifiers:
+- type: url
+  value: https://www.alphaxiv.org/abs/2612.contact-reliability-ant-colonies
+  description: alphaXiv AI Track discussion page
 date-released: '2026-12-23'
 preferred-citation:
   type: unpublished
