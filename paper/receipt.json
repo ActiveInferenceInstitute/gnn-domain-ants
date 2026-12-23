@@ -41,8 +41,8 @@
   "model_study_sha256": "0a7d6bf8da1a98adea217c5475c62eb0a6331534aeffcd5a3e2aee3a3a77b6ce",
   "acquisition_sha256": "ed24a9f2502e4ea83e6f6eb94a4dfd27b505960346e76fedd387fc62af3132de",
   "internal_links": 102,
-  "commit": "60cae89bf500975973eecc882efc929ee1e00fdc",
-  "pdf_sha256": "d5b45c72b0fa20f59da9d750d87c948addb447ae7191be9f6719469dff195fd2",
+  "commit": "e8714f1912815a1bf8a5c2e562dd56092af5ac3b",
+  "pdf_sha256": "76f1f40818c1a13ee226189778f7dde5854824f923deac5dd802b35a5d7282bf",
   "pilot_sha256": "3ff71b8519865cbb15f83d80389f7bab485b2e7b479c23eece7cac56e0732966",
   "robustness_sha256": "2c9ebf6a99843fb770ccc0839ce803c7486201368bab15e83f8ab1ddb4372fc8"
 }
