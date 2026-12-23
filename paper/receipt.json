@@ -1,5 +1,5 @@
 {
-  "source_sha256": "fbd8e4429ae9fd0d9ebc944650beb1097eb1ce4542e502cbeb92352ca831dfd7",
+  "source_sha256": "830fb304eb7b66b9dff710742bbb3234fc7a362f998f3cb395845432ba324041",
   "formal_blocks": {
     "def:reserve-activation": "Definition 1",
     "def:information-boundary": "Definition 2",
@@ -16,7 +16,7 @@
   "domain_proof_sha256": "b7b6ad443b66ac1f0e666c4eedb9b172e6ebe81a0191ea564cc0da5306a84618",
   "market_sha256": "4c1204c7bcf5f60c345a3726b2fdccdcda4b76a92b7353c5cff3a18895608a31",
   "integration_sha256": "d8102bfa80520a8bbc9422dcaea92339070c3b65e423c4e4773b56eab9d90545",
-  "offline_sha256": "8d3e189d694c109e86e3ddf64bfdd1b6a76b0de45c4645d8c003253de792e59c",
+  "offline_sha256": "3d243f6726de56239aac91442ac88d01386493d9b929f2081b7dec5b3c150f33",
   "figures": 12,
   "mathml": 74,
   "numbered_equations": {
@@ -40,8 +40,8 @@
   "model_study_sha256": "0a7d6bf8da1a98adea217c5475c62eb0a6331534aeffcd5a3e2aee3a3a77b6ce",
   "acquisition_sha256": "ed24a9f2502e4ea83e6f6eb94a4dfd27b505960346e76fedd387fc62af3132de",
   "internal_links": 102,
-  "commit": "14ad5463b2675e1f405ea29f56268f23fc742fa2",
-  "pdf_sha256": "6eae159887918f9f6b708e95885e3360abdfbb3aaee9e402383cbf8021051ad6",
+  "commit": "cc7f50093ba70e24c100dfd2f69f20ac4f8f4e66",
+  "pdf_sha256": "78e22c56670373297f502de3d12fe6dc2b0c508d7d1da8a0a2e4df2f162da3ee",
   "pilot_sha256": "3ff71b8519865cbb15f83d80389f7bab485b2e7b479c23eece7cac56e0732966",
   "robustness_sha256": "2c9ebf6a99843fb770ccc0839ce803c7486201368bab15e83f8ab1ddb4372fc8"
 }
