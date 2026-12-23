@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.contact-reliability-ant-colonies",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.contact-reliability-ant-colonies"
+  },
   "alt": "Graphical abstract for two linked paired-world simulation studies. Study I (reserve activation, 512 paired labels) reports a prospective stress reduction in task ticks plus deployment cost of 0.06072 units per tick (paired SE 0.00752; 381 wins, 5 ties, 126 losses). Study II (trail allocation, 512 paired labels) reports a prospective stress reduction in resource loss of 0.5837 units foregone per tick (paired SE 0.00095; 512 wins, 0 losses).",
   "category": "Collective behavior",
   "components": {
