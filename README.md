@@ -14,7 +14,7 @@ Does calibrating contact marks improve reserve activation across encounter rates
 
 Weight origin marks by channel-specific log likelihood instead of counting them equally. The score measures task ticks plus deployment cost per tick. Lower raw scores are better.
 
-[Design](studies/primary/discussion.md) · [GNN model](studies/primary/model.gnn.md) · [Operators](studies/primary/operators.py) · [Settings](settings/primary.json) · [Earlier results](evidence/primary.json) · [Validation results](evidence/validation-primary.json)
+[Design](studies/primary/discussion.md) · [GNN model](studies/primary/model.gnn.md) · [Frozen operators](studies/primary/operators.py) · [Settings](settings/primary.json) · [Earlier results](evidence/primary.json) · [Validation results](evidence/validation-primary.json)
 
 ## Trail allocation after route disruption
 
@@ -22,15 +22,31 @@ Can fresh inspections reduce the cost of following persistent trails when a rout
 
 Blend persistent trail intensity with fresh private route inspections. The score measures resource units foregone per tick. Lower raw scores are better.
 
-[Design](studies/second/discussion.md) · [GNN model](studies/second/model.gnn.md) · [Operators](studies/second/operators.py) · [Settings](settings/second.json) · [Earlier results](evidence/second.json) · [Validation results](evidence/validation-second.json)
+[Design](studies/second/discussion.md) · [GNN model](studies/second/model.gnn.md) · [Frozen operators](studies/second/operators.py) · [Settings](settings/second.json) · [Earlier results](evidence/second.json) · [Validation results](evidence/validation-second.json)
 
-Both studies use paired synthetic worlds. Keep their units separate. Each policy acts on the observations it can access by the decision deadline. The evaluator can use hidden states when scoring those choices. A tied score can arise even when the actions differ.
+Both studies use paired synthetic worlds. Keep their units separate. The evaluator can use hidden states when scoring choices. A tied score can arise even when the actions differ.
 
 [Research context](studies/synthesis.md) · [Formal assumptions](formal/README.md) · [Shared methods](https://github.com/ActiveInferenceInstitute/gnn-research) · [Independent checks](https://github.com/ActiveInferenceInstitute/gnn-benchmarks)
+
+## Paired decision-time comparisons (2026-12-29)
+
+Run the [decision-time runner](studies/decision_time.py) from the repository root with distinct development seeds from 10000 through 10063. Each seed generates one synthetic world shared by the baseline and proposal. Use `primary` or `second`.
+
+```sh
+python3.15 -m studies.decision_time primary 10001 10002
+```
+
+The [reserve policy](studies/primary/online.py) receives one condition’s current contact marks, capacities and previous placement. Each condition keeps independent policy state as the conditions advance together in tick order. The [route policy](studies/second/online.py) receives the tick index, current trail and probes. Task demand, route yields and the disruption schedule stay with the evaluator.
+
+The JSON report (`gnn-decision-time-pairs/2026-12-29`) includes both arms’ decisions, scores and recovery values for each seed. Positive `gain` favors the proposal. Each entry in `steps` records the released observation, its SHA-256 `inputs` digest and the action. See the [examples guide](examples/README.md) for a custom policy and the [trace](examples/trace.py) of historical stress seed 60000.
+
+The comparison and trace are unregistered diagnostics. They leave all registrations, draws and evidence unchanged. The frozen operators and JAX kernels use batch inputs that can expose unreleased values. Archived episode digests cannot establish what was available at each decision.
 
 ## Run the offline checks
 
 Use Python 3.14 or 3.15, Git and a POSIX shell. Run the commands from the repository root. Only execute trusted local study components.
+
+On macOS, CI runs the full reference suite and replays both frozen registered studies with Python 3.14 and 3.15. Some checks compare regenerated floating-point evidence byte for byte, which can depend on the platform math library. Ubuntu runs the policy and observation tests on Python 3.15.
 
 ```sh
 export PYTHON=python3.15
@@ -66,7 +82,6 @@ sh run.sh study plan second
 sh run.sh study verify primary
 sh run.sh validate --all --quick
 sh run.sh full
-python3.15 examples/trace.py second
 ```
 
 The earlier paired studies each use 64 development worlds and 128 worlds in each of two evaluation settings. The [validation summary](evidence/validation-summary.json) covers 512 fresh labels per study under each setting. Preserve the old ledgers when comparing new implementations.
