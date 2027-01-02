@@ -1,4 +1,8 @@
 {
+  "baseline": {
+    "commit": "24181c98ec1f176e03e8459a57dc60d643db59a0",
+    "measured_at": "2027-01-01"
+  },
   "default_branch": "main",
   "repo": "ActiveInferenceInstitute/gnn-domain-ants",
   "schema": "aii-readiness/v1",
